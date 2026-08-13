@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Atelier — Crème House Admin</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- ChartJS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- ==========================================
+       LOGIN VIEW
+       ========================================== -->
+  <div id="login-container" class="login-wrapper">
+    <div class="login-card">
+      <div class="login-logo">
+        <h1 class="brand-title">CRÈME HOUSE</h1>
+        <span class="gold-caps">Private Atelier Login</span>
+      </div>
+      
+      <form id="login-form" class="login-form">
+        <div class="form-group">
+          <label for="username">Email Address</label>
+          <input type="email" id="username" required placeholder="admin@cremehouse.vn">
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required placeholder="••••••••">
+        </div>
+        
+        <div class="form-options">
+          <label class="checkbox-container">
+            <input type="checkbox" id="remember-me" checked>
+            <span class="checkmark"></span>
+            Remember me
+          </label>
+          <a href="#" class="forgot-pwd">Forgot password?</a>
+        </div>
+        
+        <div id="login-error" class="login-error-msg" style="display: none;"></div>
+        
+        <button type="submit" class="btn btn-luxury-full">ENTER ATELIER</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MAIN DASHBOARD VIEW (SHELL)
+       ========================================== -->
+  <div id="admin-shell" class="admin-layout" style="display: none;">
+    <!-- Sidebar Navigation -->
+    <aside class="admin-sidebar" id="admin-sidebar">
+      <div class="sidebar-header">
+        <h2 class="brand-title">CRÈME HOUSE</h2>
+        <span class="gold-caps">ATELIER CONCIERGE</span>
+        <button class="sidebar-close" id="sidebar-close-btn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="nav-section-title">Overview</li>
+          <li><a href="#dashboard" class="sidebar-link active" data-panel="dashboard"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+          
+          <li class="nav-section-title">Catalog Management</li>
+          <li><a href="#products" class="sidebar-link" data-panel="products"><i class="fa-solid fa-cookie"></i> Products</a></li>
+          <li><a href="#flavors" class="sidebar-link" data-panel="flavors"><i class="fa-solid fa-circle-dot"></i> Box Flavors</a></li>
+          
+          <li class="nav-section-title">Sales & Orders</li>
+          <li><a href="#orders" class="sidebar-link" data-panel="orders"><i class="fa-solid fa-receipt"></i> Orders</a></li>
+          <li><a href="#customers" class="sidebar-link" data-panel="customers"><i class="fa-solid fa-users"></i> Customers</a></li>
+          <li><a href="#reservations" class="sidebar-link" data-panel="reservations"><i class="fa-solid fa-calendar-check"></i> Salon Bookings</a></li>
+          
+          <li class="nav-section-title">Site Design</li>
+          <li><a href="#cms" class="sidebar-link" data-panel="cms"><i class="fa-solid fa-pen-nib"></i> Homepage CMS</a></li>
+          <li><a href="#analytics" class="sidebar-link" data-panel="analytics"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+        </ul>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="admin-user-info">
+          <div class="user-avatar"><i class="fa-solid fa-circle-user"></i></div>
+          <div class="user-meta">
+            <span class="user-name" id="display-user">Admin</span>
+            <span class="user-role">Pastry Chef / Manager</span>
+          </div>
+        </div>
+        <button class="btn-logout" id="btn-logout-sidebar"><i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</button>
+      </div>
+    </aside>
+
+    <!-- Main Content Container -->
+    <main class="admin-main">
+      <!-- Top Bar -->
+      <header class="admin-topbar">
+        <button class="sidebar-toggle" id="sidebar-toggle-btn"><i class="fa-solid fa-bars"></i></button>
+        <div class="topbar-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search orders, products, customers..." id="global-search-input">
+        </div>
+        <div class="topbar-actions">
+          <a href="/" target="_blank" class="btn btn-border btn-view-site"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Boutique</a>
+          <div class="topbar-notifications">
+            <i class="fa-solid fa-bell"></i>
+            <span class="badge" id="orders-badge-count">0</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="admin-container">
+        <!-- DYNAMIC PANELS -->
+        
+        <!-- 1. DASHBOARD OVERVIEW PANEL -->
+        <section id="panel-dashboard" class="dashboard-panel panel-view active">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Atelier Summary</span>
+              <h1 class="panel-title">Dashboard Overview</h1>
+            </div>
+            <div class="panel-actions">
+              <button class="btn btn-border" id="btn-refresh-dashboard"><i class="fa-solid fa-arrows-rotate"></i> Sync Data</button>
+            </div>
+          </div>
+          
+          <!-- Statistics Cards Grid -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-coins"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Revenue</span>
+                <h3 class="stat-value" id="stat-revenue">0đ</h3>
+                <span class="stat-trend green-text"><i class="fa-solid fa-arrow-trend-up"></i> +12.4% vs last month</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Orders</span>
+                <h3 class="stat-value" id="stat-orders">0</h3>
+                <span class="stat-trend green-text"><i class="fa-solid fa-arrow-trend-up"></i> +8.2% vs yesterday</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-box-open"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Active Products</span>
+                <h3 class="stat-value" id="stat-products">0</h3>
+                <span class="stat-trend gold-text" id="stat-low-stock">0 low stock warnings</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Customers</span>
+                <h3 class="stat-value" id="stat-customers">0</h3>
+                <span class="stat-trend green-text"><i class="fa-solid fa-arrow-trend-up"></i> +15.7% new signups</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Recent Orders Block -->
+          <div class="dashboard-block margin-top-30">
+            <div class="block-header">
+              <h3 class="block-title">Recent Boutique Orders</h3>
+              <a href="#orders" class="btn btn-link btn-view-all-orders">View All Orders <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="table-responsive">
+              <table class="atelier-table">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Total</th>
+                    <th>Method</th>
+                    <th>Status</th>
+                    <th class="text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="recent-orders-list">
+                  <!-- Rendered dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. PRODUCTS PANEL (CRUD) -->
+        <section id="panel-products" class="products-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Catalog management</span>
+              <h1 class="panel-title">Gourmet Products</h1>
+            </div>
+            <div class="panel-actions">
+              <button class="btn btn-luxury" id="btn-add-product"><i class="fa-solid fa-plus"></i> Add New Product</button>
+            </div>
+          </div>
+          
+          <div class="catalog-filters-bar">
+            <div class="filter-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Search by name, description..." id="prod-search-input">
+            </div>
+            <div class="filter-dropdowns">
+              <select id="prod-cat-filter">
+                <option value="all">All Categories</option>
+                <option value="macarons">Signature Macarons</option>
+                <option value="pastries">Patisserie Pastries</option>
+                <option value="chocolates">Artisanal Chocolates</option>
+                <option value="teas">Fine Teas & Gifts</option>
+              </select>
+              <select id="prod-stock-filter">
+                <option value="all">All Stock Statuses</option>
+                <option value="in">In Stock</option>
+                <option value="low">Low Stock</option>
+                <option value="out">Sold Out</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="atelier-table">
+              <thead>
+                <tr>
+                  <th>Image</th>
+                  <th>Product Details</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>Featured</th>
+                  <th>Status</th>
+                  <th class="text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="products-list">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 3. BOX FLAVORS PANEL -->
+        <section id="panel-flavors" class="flavors-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Macaron Customizer config</span>
+              <h1 class="panel-title">Custom Box Flavors</h1>
+            </div>
+            <div class="panel-actions">
+              <button class="btn btn-luxury" id="btn-add-flavor"><i class="fa-solid fa-plus"></i> Add Flavor</button>
+            </div>
+          </div>
+          
+          <p class="section-desc">Manage the available macaron flavors inside the customer-facing Custom Box Builder workshop. Changes sync instantly.</p>
+          
+          <div class="flavors-grid-container" id="admin-flavors-grid">
+            <!-- Rendered dynamically -->
+          </div>
+        </section>
+
+        <!-- 4. ORDERS PANEL -->
+        <section id="panel-orders" class="orders-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Sales Fulfilment</span>
+              <h1 class="panel-title">Boutique Orders</h1>
+            </div>
+          </div>
+          
+          <div class="catalog-filters-bar">
+            <div class="filter-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Search by Order ID or name..." id="order-search-input">
+            </div>
+            <div class="filter-dropdowns">
+              <select id="order-status-filter">
+                <option value="all">All Statuses</option>
+                <option value="Pending">Pending</option>
+                <option value="Paid">Paid</option>
+                <option value="Preparing">Preparing</option>
+                <option value="Baking">Baking</option>
+                <option value="Shipping">Shipping</option>
+                <option value="Delivered">Delivered</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="atelier-table">
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer Information</th>
+                  <th>Date & Time</th>
+                  <th>Order Contents</th>
+                  <th>Total Price</th>
+                  <th>Method</th>
+                  <th>Status</th>
+                  <th class="text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="orders-list">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 5. CUSTOMERS PANEL -->
+        <section id="panel-customers" class="customers-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">CRM Atelier</span>
+              <h1 class="panel-title">Customers Directory</h1>
+            </div>
+          </div>
+          
+          <div class="table-responsive">
+            <table class="atelier-table">
+              <thead>
+                <tr>
+                  <th>Customer Name</th>
+                  <th>Email Address</th>
+                  <th>Phone Number</th>
+                  <th>Total Orders</th>
+                  <th>Total Spending</th>
+                  <th>Last Order Date</th>
+                  <th>Account Status</th>
+                </tr>
+              </thead>
+              <tbody id="customers-list-body">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 6. HOMEPAGE CMS PANEL -->
+        <section id="panel-cms" class="cms-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Content Management</span>
+              <h1 class="panel-title">Homepage Layout Editor</h1>
+            </div>
+            <div class="panel-actions">
+              <button class="btn btn-luxury" id="btn-save-cms"><i class="fa-solid fa-floppy-disk"></i> Save Layout Changes</button>
+            </div>
+          </div>
+          
+          <form id="cms-editor-form" class="cms-editor-grid">
+            <!-- Hero Section -->
+            <div class="cms-card">
+              <h3 class="cms-card-title"><i class="fa-solid fa-image"></i> Hero Section</h3>
+              <div class="form-group">
+                <label for="cms-hero-title">Hero Title Text</label>
+                <input type="text" id="cms-hero-title" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="cms-hero-sub">Hero Subtitle</label>
+                <textarea id="cms-hero-sub" class="form-control" rows="3"></textarea>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="cms-hero-cta">CTA Button Text</label>
+                  <input type="text" id="cms-hero-cta" class="form-control">
+                </div>
+                <div class="form-group">
+                  <label for="cms-hero-link">CTA Link Target</label>
+                  <input type="text" id="cms-hero-link" class="form-control">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cms-hero-img">Background Image Path</label>
+                <input type="text" id="cms-hero-img" class="form-control">
+              </div>
+            </div>
+            
+            <!-- Brand Story Section -->
+            <div class="cms-card">
+              <h3 class="cms-card-title"><i class="fa-solid fa-book-open"></i> Brand Heritage Preview</h3>
+              <div class="form-group">
+                <label for="cms-story-title">Section Title</label>
+                <input type="text" id="cms-story-title" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="cms-story-desc">Heritage Description Text</label>
+                <textarea id="cms-story-desc" class="form-control" rows="5"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="cms-story-img">Lifestyle Image Path</label>
+                <input type="text" id="cms-story-img" class="form-control">
+              </div>
+            </div>
+
+            <!-- Promo Builder Section -->
+            <div class="cms-card full-width">
+              <h3 class="cms-card-title"><i class="fa-solid fa-gift"></i> Custom Gifting Promotion Block</h3>
+              <div class="form-group">
+                <label for="cms-promo-title">Promotion Header</label>
+                <input type="text" id="cms-promo-title" class="form-control">
+              </div>
+              <div class="form-group">
+                <label for="cms-promo-desc">Promotion Description</label>
+                <textarea id="cms-promo-desc" class="form-control" rows="3"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="cms-promo-img">Background Lifestyle Image Path</label>
+                <input type="text" id="cms-promo-img" class="form-control">
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <!-- 7. ANALYTICS PANEL -->
+        <section id="panel-analytics" class="analytics-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Performance metrics</span>
+              <h1 class="panel-title">Business Analytics</h1>
+            </div>
+          </div>
+          
+          <div class="cms-card full-width" style="margin-bottom: 30px;">
+            <h3 class="cms-card-title"><i class="fa-solid fa-chart-line"></i> Revenue Trend (Last 6 Months)</h3>
+            <p class="card-subtitle">Monthly breakdown of gross luxury sales.</p>
+            <div style="height: 280px; position: relative;">
+              <canvas id="chart-revenue-trend"></canvas>
+            </div>
+          </div>
+          
+          <div class="analytics-dashboard-grid">
+            <!-- Left: Popular Flavors -->
+            <div class="cms-card">
+              <h3 class="cms-card-title"><i class="fa-solid fa-cookie-bite"></i> Custom Box Macaron Popularity</h3>
+              <p class="card-subtitle">Aggregate flavor selections chosen by clients inside the online box builder.</p>
+              <div style="height: 250px; position: relative;">
+                <canvas id="chart-flavor-popularity"></canvas>
+              </div>
+            </div>
+            
+            <!-- Right: Revenue by Category -->
+            <div class="cms-card">
+              <h3 class="cms-card-title"><i class="fa-solid fa-pie-chart"></i> Revenue by Department</h3>
+              <p class="card-subtitle">Revenue distribution across Crème House departments.</p>
+              <div style="height: 250px; position: relative;">
+                <canvas id="chart-cat-revenue"></canvas>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. RESERVATIONS PANEL -->
+        <section id="panel-reservations" class="reservations-panel panel-view">
+          <div class="panel-header">
+            <div>
+              <span class="gold-caps">Salon de Thé Concierge</span>
+              <h1 class="panel-title">Afternoon Tea Reservations</h1>
+            </div>
+          </div>
+          
+          <!-- Statistics Cards Grid (Unified Theme) -->
+          <div class="stats-grid" style="margin-bottom: 30px;">
+            <div class="stat-card">
+              <div class="stat-icon" style="background-color: #FFF2DF; color: #A3703C;"><i class="fa-solid fa-calendar-check"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Total Reservations</span>
+                <h3 class="stat-value" id="res-stat-total">0</h3>
+                <span class="stat-trend gold-text"><i class="fa-solid fa-bell"></i> Bookings recorded</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" style="background-color: #E2ECE2; color: #4A6E4A;"><i class="fa-solid fa-users"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Guests Expected</span>
+                <h3 class="stat-value" id="res-stat-guests">0</h3>
+                <span class="stat-trend green-text"><i class="fa-solid fa-face-smile"></i> Dining in Salon</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" style="background-color: #E8F4FD; color: #007bff;"><i class="fa-solid fa-circle-check"></i></div>
+              <div class="stat-info">
+                <span class="stat-label">Confirmed Bookings</span>
+                <h3 class="stat-value" id="res-stat-confirmed">0</h3>
+                <span class="stat-trend blue-text"><i class="fa-solid fa-shield-halved"></i> Secured tables</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Atelier Table Style -->
+          <div class="table-responsive">
+            <table class="atelier-table">
+              <thead>
+                <tr>
+                  <th>Client</th>
+                  <th>Phone Number</th>
+                  <th>Date</th>
+                  <th>Time Slot</th>
+                  <th>Guests</th>
+                  <th>Special Notes</th>
+                  <th>Status</th>
+                  <th class="text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="reservations-list-body">
+                <!-- Rendered dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ==========================================
+       MODALS & SLIDE-OUT DRAWER OVERLAYS
+       ========================================== -->
+  <!-- 1. PRODUCT CRUD MODAL -->
+  <div class="drawer-overlay" id="product-modal-overlay"></div>
+  <div class="admin-drawer" id="product-drawer">
+    <div class="drawer-header">
+      <h3 id="product-drawer-title">Add New Product</h3>
+      <button class="drawer-close" id="btn-close-product-drawer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    
+    <div class="drawer-body">
+      <form id="product-editor-form">
+        <input type="hidden" id="prod-form-mode" value="create">
+        <input type="hidden" id="prod-form-id">
+        
+        <div class="form-group">
+          <label for="prod-name">Product Name <span class="required">*</span></label>
+          <input type="text" id="prod-name" required placeholder="e.g. Pistachio Royale">
+        </div>
+        
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="prod-category">Category <span class="required">*</span></label>
+            <select id="prod-category" required>
+              <option value="macarons">Signature Macarons</option>
+              <option value="pastries">Patisserie Pastries</option>
+              <option value="chocolates">Artisanal Chocolates</option>
+              <option value="teas">Fine Teas & Gifts</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="prod-badge">Badge (e.g. Best Seller)</label>
+            <input type="text" id="prod-badge" placeholder="Organic / Vegan / Hot">
+          </div>
+        </div>
+        
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="prod-price">Price (VND) <span class="required">*</span></label>
+            <input type="number" id="prod-price" required min="0" placeholder="e.g. 48000">
+          </div>
+          <div class="form-group">
+            <label for="prod-stock">Stock Quantity <span class="required">*</span></label>
+            <input type="number" id="prod-stock" required min="0" value="50">
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="prod-desc">Gourmet Description</label>
+          <textarea id="prod-desc" rows="4" placeholder="Description of flavor profile, ganache, casing..."></textarea>
+        </div>
+        
+        <div class="form-group">
+          <label for="prod-img">Product Image Link <span class="required">*</span></label>
+          <div class="img-upload-combo">
+            <input type="text" id="prod-img" required placeholder="assets/filename.jpg">
+          </div>
+          <!-- Image preview -->
+          <div class="drawer-img-preview" id="prod-img-preview-box">
+            <img src="" alt="Product Preview" id="prod-img-preview-img" style="display: none;">
+            <div class="no-img-text"><i class="fa-solid fa-image"></i> Preview will load here</div>
+          </div>
+        </div>
+        
+        <div class="form-row-2">
+          <label class="checkbox-container">
+            <input type="checkbox" id="prod-featured">
+            <span class="checkmark"></span>
+            Feature on Homepage
+          </label>
+          <label class="checkbox-container">
+            <input type="checkbox" id="prod-active" checked>
+            <span class="checkmark"></span>
+            Active & Available
+          </label>
+        </div>
+        
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-border" id="btn-cancel-product-drawer">Cancel</button>
+          <button type="submit" class="btn btn-luxury-full">SAVE PRODUCT</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. ORDER DETAILS MODAL -->
+  <div class="drawer-overlay" id="order-modal-overlay"></div>
+  <div class="admin-drawer" id="order-drawer">
+    <div class="drawer-header">
+      <h3>Order Details</h3>
+      <button class="drawer-close" id="btn-close-order-drawer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    
+    <div class="drawer-body" id="order-details-content">
+      <!-- Loaded dynamically -->
+    </div>
+  </div>
+
+  <!-- 3. BOX FLAVOR MODAL -->
+  <div class="drawer-overlay" id="flavor-modal-overlay"></div>
+  <div class="admin-drawer" id="flavor-drawer" style="max-width: 450px;">
+    <div class="drawer-header">
+      <h3 id="flavor-drawer-title">Add Macaron Flavor</h3>
+      <button class="drawer-close" id="btn-close-flavor-drawer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    
+    <div class="drawer-body">
+      <form id="flavor-editor-form">
+        <input type="hidden" id="flav-form-mode" value="create">
+        <input type="hidden" id="flav-form-oldname">
+        
+        <div class="form-group">
+          <label for="flav-name">Flavor Name <span class="required">*</span></label>
+          <input type="text" id="flav-name" required placeholder="e.g. Sicilian Pistachio">
+        </div>
+        
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="flav-color">Hex Dot Color <span class="required">*</span></label>
+            <input type="color" id="flav-color" value="#C3E3C3" style="padding: 2px; height: 40px; cursor: pointer;">
+          </div>
+          <div class="form-group">
+            <label for="flav-font-color">Font Color Mode <span class="required">*</span></label>
+            <select id="flav-font-color" required>
+              <option value="#3D251E">Dark Wood (For Light Dots)</option>
+              <option value="#FAF7F0">Ivory Cream (For Dark Dots)</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="drawer-actions" style="margin-top: 30px;">
+          <button type="button" class="btn btn-border" id="btn-cancel-flavor-drawer">Cancel</button>
+          <button type="submit" class="btn btn-luxury-full">SAVE FLAVOR</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

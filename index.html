@@ -1,0 +1,1834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crème House | French Luxury Patisserie since 2026</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover the world of luxury French baking at Crème House. Indulge in artisanal macarons, exquisite pastries, afternoon tea experiences, and premium Parisian gift sets.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for Luxury UI -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="main-header">
+    <div class="header-container">
+      
+      <!-- Mobile Navigation Toggle -->
+      <button class="mobile-nav-toggle" aria-label="Toggle menu" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Main Navigation Menu -->
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="#trang-chu" class="nav-link active" data-tab="trang-chu">Home</a></li>
+          <li class="has-submenu">
+            <a href="#cua-hang" class="nav-link" data-tab="cua-hang">Shop <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="submenu">
+              <li><a href="#cua-hang?cat=macarons" class="sub-link" data-cat="macarons">Macarons</a></li>
+              <li><a href="#cua-hang?cat=pastries" class="sub-link" data-cat="pastries">Patisserie (Pastries)</a></li>
+              <li><a href="#cua-hang?cat=chocolates" class="sub-link" data-cat="chocolates">Artisanal Chocolates</a></li>
+              <li><a href="#cua-hang?cat=teas" class="sub-link" data-cat="teas">French Teas</a></li>
+            </ul>
+          </li>
+          <li><a href="#hop-qua-macaron" class="nav-link" data-tab="hop-qua-macaron">Custom Box</a></li>
+          <li><a href="#personalized-cake-card" class="nav-link" data-tab="personalized-cake-card">Bespoke Cake</a></li>
+          <li class="logo-placeholder-desktop"></li>
+          <li><a href="#cau-chuyen" class="nav-link" data-tab="cau-chuyen">Our Story</a></li>
+          <li><a href="#tra-chieu" class="nav-link" data-tab="tra-chieu">Salon de Thé</a></li>
+          <li><a href="#journal" class="nav-link" data-tab="journal">Journal</a></li>
+          <li><a href="#lien-he" class="nav-link" data-tab="lien-he">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Center Logo (Absolute positioned) -->
+      <div class="header-logo">
+        <a href="#trang-chu" data-tab="trang-chu" class="logo-link">
+          <img src="assets/logo.png" alt="Crème House Logo" class="brand-logo-img">
+        </a>
+      </div>
+
+      <!-- Header Right Utilities -->
+      <div class="header-utilities">
+        <button class="util-btn search-trigger" aria-label="Search" id="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <a href="#tai-khoan" class="util-btn profile-trigger" aria-label="Account" style="display: flex; align-items: center; justify-content: center; text-decoration: none; color: inherit;">
+          <i class="fa-regular fa-user"></i>
+        </a>
+        <button class="util-btn cart-trigger" aria-label="Cart" id="cart-btn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cart-badge">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Search Modal -->
+  <div class="search-overlay" id="search-overlay">
+    <button class="close-search" id="close-search">&times;</button>
+    <div class="search-modal-content">
+      <h3 class="search-title">WHAT SWEET REVELATION DO YOU SEEK?</h3>
+      <div class="search-bar-wrapper">
+        <input type="text" placeholder="Search Macarons, Croissants, Chocolates, Teas..." class="search-input" id="search-input">
+        <button class="search-submit-btn"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="popular-searches">
+        <span>Popular:</span>
+        <a href="#cua-hang?cat=macarons" class="tag">Bourbon Vanilla</a>
+        <a href="#cua-hang?cat=pastries" class="tag">Ispahan</a>
+        <a href="#cua-hang?cat=chocolates" class="tag">Dark Chocolates</a>
+        <a href="#cua-hang?cat=teas" class="tag">Marie-Antoinette Tea</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page View Container (Dynamic SPA Content) -->
+  <main class="main-content-area">
+
+    <!-- PAGE 1: HOME -->
+    <section id="page-trang-chu" class="page-view active">
+      
+      <!-- Hero Slider -->
+      <div class="hero-slider" id="hero-slider">
+        <div class="slider-wrapper">
+          
+          <!-- Slide 1: High-Fashion Brand Artwork -->
+          <div class="slider-slide active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('assets/khanh.png'); background-size: cover; background-position: center;">
+            <div class="slide-content">
+              <span class="slide-subtitle">Chic Parisian Escape</span>
+              <h1 class="slide-title">A Riviera Sunset Journey</h1>
+              <p class="slide-description">Indulge in our exquisite macarons on a scenic journey of taste. Handcrafted delicacies inspired by the historic tea salons of Paris.</p>
+              <a href="#cua-hang" class="btn btn-luxury" data-tab="cua-hang">Explore the Boutique</a>
+            </div>
+          </div>
+
+          <!-- Slide 2: Playful Concept Art -->
+          <div class="slider-slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)), url('assets/chatgpt.png'); background-size: cover; background-position: center;">
+            <div class="slide-content">
+              <span class="slide-subtitle">Atelier de Pâtisserie</span>
+              <h2 class="slide-title">Playful Sweet Artistry</h2>
+              <p class="slide-description">Where traditional French baking meets modern dessert fantasy. Discover our signature flaky croissants and bespoke confections crafted to delight.</p>
+              <a href="#cua-hang" class="btn btn-luxury" data-tab="cua-hang">Explore the Boutique</a>
+            </div>
+          </div>
+        
+          
+          <!-- Slide 4: Video Presentation -->
+          <div class="slider-slide video-slide">
+            <video autoplay muted loop playsinline class="slide-video-bg">
+              <source src="assets/promo_video.mp4" type="video/mp4">
+            </video>
+            <div class="slide-content">
+              <span class="slide-subtitle">Crème House since 2026</span>
+              <h2 class="slide-title">A Symphony of Sweet Artistry</h2>
+              <p class="slide-description">Exquisite French delicacies handcrafted daily by our master bakers, preserving time-honored traditional techniques and recipes.</p>
+              <a href="#cua-hang" class="btn btn-luxury" data-tab="cua-hang">Explore the Boutique</a>
+            </div>
+          </div>
+          
+          <!-- Slide 5: Custom Box -->
+          <div class="slider-slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('assets/maracon.jpeg');">
+            <div class="slide-content">
+              <span class="slide-subtitle">Bespoke Experience</span>
+              <h2 class="slide-title">Custom Macaron Gift Box</h2>
+              <p class="slide-description">Curate your personal selection of legendary macarons into our signature gold-embossed emerald gift box.</p>
+              <a href="#hop-qua-macaron" class="btn btn-luxury" data-tab="hop-qua-macaron">Create Your Box</a>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Slider Controls -->
+        <button class="slider-arrow prev" id="slider-prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-arrow next" id="slider-next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <!-- Slider Dots -->
+        <div class="slider-dots" id="slider-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+          <span class="dot" data-index="3"></span>
+          <span class="dot" data-index="4"></span>
+        </div>
+      </div>
+
+      <!-- Welcome Banner -->
+      <section class="welcome-intro section-spacing">
+        <div class="container text-center max-w-700">
+          <img src="assets/logo.png" alt="Crème House Small Logo" class="decor-logo">
+          <h2 class="section-title">Welcome to Crème House</h2>
+          <p class="paragraph-lead">Where the love for classical French baking comes to life. Established in 2026, Crème House brings you buttery, flaky croissants and exquisite macarons inspired by the historic tea salons of Paris.</p>
+          <div class="vintage-divider">
+            <span class="line"></span>
+            <span class="diamond">✦</span>
+            <span class="line"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collections Grid -->
+      <section class="collections-section">
+        <div class="container">
+          <h3 class="collection-header text-center">OUR PATISSERIE COLLECTIONS</h3>
+          <div class="grid grid-4 cols-md-2 cols-sm-1">
+            
+            <!-- Collection Item 1 -->
+            <a href="#cua-hang?cat=macarons" class="collection-card" data-cat="macarons">
+              <div class="card-image-wrapper">
+                <img src="assets/an.jpeg" alt="Macaron Collection" class="card-img">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-info">
+                <h4 class="card-title">Signature Macarons</h4>
+                <span class="card-link-text">Shop Collection <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+            
+            <!-- Collection Item 2 -->
+            <a href="#cua-hang?cat=pastries" class="collection-card" data-cat="pastries">
+              <div class="card-image-wrapper">
+                <img src="assets/mam.jpeg" alt="French Pastries" class="card-img">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-info">
+                <h4 class="card-title">Patisserie Pastries</h4>
+                <span class="card-link-text">Shop Collection <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+
+            <!-- Collection Item 3 -->
+            <a href="#cua-hang?cat=chocolates" class="collection-card" data-cat="chocolates">
+              <div class="card-image-wrapper">
+                <img src="assets/soco.jpeg" alt="Artisanal Chocolates" class="card-img">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-info">
+                <h4 class="card-title">Artisanal Chocolates</h4>
+                <span class="card-link-text">Shop Collection <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+
+            <!-- Collection Item 4 -->
+            <a href="#cua-hang?cat=teas" class="collection-card" data-cat="teas">
+              <div class="card-image-wrapper">
+                <img src="assets/tra.jpeg" alt="Fine Teas & Gifts" class="card-img">
+                <div class="card-overlay"></div>
+              </div>
+              <div class="card-info">
+                <h4 class="card-title">Fine Teas , Gifts</h4>
+                <span class="card-link-text">Shop Collection <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- New Section 1: Lifestyle Experience -->
+      <section class="lifestyle-section section-spacing">
+        <div class="container">
+          <div class="lifestyle-wrapper">
+            <div class="lifestyle-image" style="background-image: url('assets/cthuc.jpeg');"></div>
+            <div class="lifestyle-content">
+              <span class="lifestyle-tag">THE 5 SIGNATURES OF A PERFECT MACARON</span>
+              <h3 class="lifestyle-title">The art is in the details</h3>
+              <p class="lifestyle-text">At Crème House, perfection is never accidental. Every shell, every filling, and every delicate detail is carefully crafted to create a macaron that is as beautiful as it is unforgettable.</p>
+              
+              <div class="lifestyle-features">
+                <div class="feature-item">
+                  <div class="feature-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                  <div class="feature-info">
+                    <h5>Concierge Chilled Delivery</h5>
+                    <p>Delivered in temperature-controlled cases to preserve texture and flavor profile.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <div class="feature-icon"><i class="fa-solid fa-gift"></i></div>
+                  <div class="feature-info">
+                    <h5>Signature Box Presentation</h5>
+                    <p>Wrapped with custom silk ribbons, perfect for gifting your loved ones.</p>
+                  </div>
+                </div>
+              </div>
+              <a href="#cua-hang" class="btn btn-luxury-dark" data-tab="cua-hang">Explore the Boutique</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promo Custom builder Teaser -->
+      <section class="promo-builder section-spacing">
+        <div class="container">
+          <div class="promo-wrapper">
+            <div class="promo-image" style="background-image: url('assets/dep.jpeg');"></div>
+            <div class="promo-content">
+              <span class="promo-tag">Bespoke Gifting</span>
+              <h3 class="promo-title">Create Your Signature Assortment</h3>
+              <p class="promo-text">Experience a personalized touch of luxury. Choose a box size from 6 to 24 pieces and fill it with your preferred selection of colorful French macarons. Select from traditional Bourbon Vanilla to floral Rose Petal and fragrant Marie-Antoinette tea-infused ganache.</p>
+              <a href="#hop-qua-macaron" class="btn btn-luxury-dark" data-tab="hop-qua-macaron">Build Your Box</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Section 2: Playful Artistry -->
+      <section class="artistry-section section-spacing" style="background-color: var(--color-white); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+        <div class="container">
+          <div class="artistry-wrapper">
+            <div class="artistry-content">
+              <span class="artistry-tag">Sweet Innovations</span>
+              <h3 class="artistry-title">Laminated Layers, Filled with Love</h3>
+              <p class="artistry-text">Our master bakers combine classical French culinary standards with playful, modern dessert designs. The signature pulled croissant is fermented for 48 hours to create perfect flaky, golden laminated layers, filled with a delightful gooey cream that stretches with every pull. Crafted daily using Normandy butter and fresh organic berries.</p>
+              
+              <div class="artistry-stats">
+                <div class="stat-box">
+                  <span class="stat-number">48h</span>
+                  <span class="stat-label">Fermentation</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-number">100%</span>
+                  <span class="stat-label">Normandy Butter</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-number">Zero</span>
+                  <span class="stat-label">Preservatives</span>
+                </div>
+              </div>
+              <a href="#personalized-cake-card" class="btn btn-luxury-dark" data-tab="personalized-cake-card">Customize a Cake</a>
+            </div>
+            <div class="artistry-image" style="background-image: url('assets/chia.jpeg');"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Heritage Preview Section -->
+      <section class="heritage-preview text-center section-spacing" style="background-image: linear-gradient(rgba(250, 247, 240, 0.92), rgba(250, 247, 240, 0.92)), url('assets/hero.jpg');">
+        <div class="container max-w-800">
+          <h3 class="story-title">CRÈME HOUSE</h3>
+          <p class="story-text">Established in 2026 with the vision of curating authentic French culinary art in Vietnam. We source rich Normandy butter, gourmet French flour, and execute traditional long 48-hour dough fermentation techniques to craft perfect croissants, pastries, and macarons.</p>
+          <a href="#cau-chuyen" class="btn btn-border" data-tab="cau-chuyen">Discover Our Heritage</a>
+        </div>
+      </section>
+
+
+    </section>
+
+    <!-- PAGE 2: SHOP -->
+    <section id="page-cua-hang" class="page-view">
+      <div class="shop-banner" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('assets/hero.jpg');">
+        <div class="shop-banner-content text-center">
+          <h1 class="shop-title" id="shop-category-title">Boutique Shop</h1>
+          <p class="shop-subtitle">Indulge in the finest French confections</p>
+        </div>
+      </div>
+      
+      <div class="container shop-layout">
+        
+        <!-- Category Selector Sidebar (Sticky) -->
+        <aside class="shop-sidebar">
+          <h3 class="sidebar-title">Categories</h3>
+          <ul class="category-menu">
+            <li><button class="cat-btn active" data-filter="all">All Products</button></li>
+            <li><button class="cat-btn" data-filter="macarons">Signature Macarons</button></li>
+            <li><button class="cat-btn" data-filter="pastries">Patisserie (Pastries)</button></li>
+            <li><button class="cat-btn" data-filter="chocolates">Chocolates</button></li>
+            <li><button class="cat-btn" data-filter="teas">French Teas</button></li>
+          </ul>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="shop-main">
+          <div class="shop-controls">
+            <span class="product-count" id="product-count">Showing 8 products</span>
+            <div class="sort-wrapper">
+              <label for="sort-select">Sort by:</label>
+              <select id="sort-select" class="sort-select">
+                <option value="default">Default</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-3 cols-md-2 cols-sm-1 gap-medium" id="products-grid">
+            <!-- Products will be generated dynamically by JavaScript -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3: CUSTOM MACARON BOX BUILDER -->
+    <section id="page-hop-qua-macaron" class="page-view">
+      <div class="builder-header text-center">
+        <span class="gold-caps">Atelier Macaron</span>
+        <h1>Design Your Gift Box</h1>
+        <p class="max-w-600 margin-auto text-muted">Select an elegant box size and fill it with your favorite French macarons for a truly personalized gifting experience.</p>
+      </div>
+
+      <div class="container builder-layout">
+        
+        <!-- Left: Visual Box Preview -->
+        <div class="builder-preview-panel">
+          <div class="box-visual-container">
+            <!-- Dynamic 3D-like box preview showing filling status -->
+            <div class="box-preview-frame" id="box-preview-frame">
+              <div class="box-cover-art">
+                <img src="assets/logo.png" alt="Crème House Vintage Logo" class="box-logo-preview">
+                <span class="box-tagline">Crème de Douceurs</span>
+              </div>
+              <div class="box-tray-grid" id="box-tray-grid">
+                <!-- Macaron slots will be rendered here dynamically -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- Box Stats -->
+          <div class="box-stats">
+            <div class="stat-item">
+              <span class="stat-label">Macarons added:</span>
+              <span class="stat-value"><strong id="current-macaron-count">0</strong> / <span id="target-macaron-count">12</span> pieces</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Selected Box:</span>
+              <span class="stat-value" id="selected-box-name">Prestige Box (12 pcs)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Total Price:</span>
+              <span class="stat-value gold-price" id="box-total-price">390,000đ</span>
+            </div>
+          </div>
+          <div class="box-progress-bar-wrapper">
+            <div class="box-progress-bar" id="box-progress-bar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Right: Configurations and Selection -->
+        <div class="builder-control-panel">
+          
+          <!-- Step 1: Choose Box Size -->
+          <div class="builder-step">
+            <h3 class="step-title"><span class="step-num">1</span>Choose Box Size</h3>
+            <div class="box-size-selector">
+              
+              <button class="box-size-card" data-size="6" data-price="210000" data-name="Mignon Box (6 pcs)">
+                <span class="box-size-title">Mignon (6 pcs)</span>
+                <span class="box-size-desc">Ideal for a quick personal treat or tasting.</span>
+                <span class="box-size-price">210,000đ</span>
+              </button>
+
+              <button class="box-size-card active" data-size="12" data-price="390000" data-name="Prestige Box (12 pcs)">
+                <span class="box-size-title">Prestige (12 pcs)</span>
+                <span class="box-size-desc">A perfect gift choice to share sweet moments.</span>
+                <span class="box-size-price">390,000đ</span>
+              </button>
+
+              <button class="box-size-card" data-size="18" data-price="560000" data-name="Impérial Box (18 pcs)">
+                <span class="box-size-title">Impérial (18 pcs)</span>
+                <span class="box-size-desc">An elegant arrangement expressing gratitude.</span>
+                <span class="box-size-price">560,000đ</span>
+              </button>
+
+              <button class="box-size-card" data-size="24" data-price="720000" data-name="Céleste Box (24 pcs)">
+                <span class="box-size-title">Céleste (24 pcs)</span>
+                <span class="box-size-desc">The ultimate party collection of colors and flavors.</span>
+                <span class="box-size-price">720,000đ</span>
+              </button>
+
+            </div>
+          </div>
+
+          <!-- Step 2: Choose Flavors -->
+          <div class="builder-step">
+            <div class="step-header">
+              <h3 class="step-title"><span class="step-num">2</span>Select Flavors</h3>
+              <button class="btn-clear-box" id="btn-clear-box"><i class="fa-solid fa-rotate-left"></i> Reset Box</button>
+            </div>
+            <p class="step-subtitle">Click flavors below to fill the slots (up to box capacity):</p>
+            
+            <div class="flavor-grid" id="flavor-selector-grid">
+              <!-- Flavor item buttons generated dynamically -->
+            </div>
+          </div>
+
+          <!-- Step 3: Add to Cart -->
+          <div class="builder-step action-step">
+            <button class="btn btn-luxury-full" id="btn-add-box-to-cart" disabled>
+              <i class="fa-solid fa-cart-plus"></i> ADD CUSTOM BOX TO BAG
+            </button>
+            <p class="builder-help-text" id="builder-help-text">Please add 12 macarons to complete your gift box.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 3.5: PERSONALIZED CAKE CARD CUSTOMIZER -->
+    <section id="page-personalized-cake-card" class="page-view">
+      <div class="builder-header text-center">
+        <span class="gold-caps">Atelier Gâteau</span>
+        <h1>Personalized Cake Card</h1>
+        <p class="max-w-600 margin-auto text-muted">Select a signature celebration cake, write a heartfelt message, and watch your custom greeting card materialize in real-time next to your gift.</p>
+      </div>
+
+      <div class="container customizer-layout">
+        
+        <!-- Left: Form Controls -->
+        <div class="customizer-control-panel">
+          
+          <!-- Step 1: Choose Cake -->
+          <div class="customizer-step">
+            <h3 class="step-title"><span class="step-num">1</span>Select Celebration Cake</h3>
+            <div class="cake-selector-grid">
+              
+              <!-- Option 1 -->
+              <div class="cake-option-card active" data-cake-id="cake-strawberry-cloud" data-cake-name="Strawberry Cloud Cake" data-cake-image="assets/prod_pastries_1_assortiment_de_glaces__vanille___framboise.jpg" data-cake-price="650000">
+                <div class="cake-opt-image">
+                  <img src="assets/prod_pastries_1_assortiment_de_glaces__vanille___framboise.jpg" alt="Strawberry Cloud Cake">
+                </div>
+                <div class="cake-opt-info">
+                  <span class="cake-opt-title">Strawberry Cloud Cake</span>
+                  <span class="cake-opt-desc">Fluffy sponge cake with fresh strawberries & rich Chantilly cream.</span>
+                  <span class="cake-opt-price">650,000đ</span>
+                </div>
+              </div>
+
+              <!-- Option 2 -->
+              <div class="cake-option-card" data-cake-id="cake-rose-celebration" data-cake-name="Rose Celebration Cake" data-cake-image="assets/prod_pastries_2_raspberry_ice_cream.jpg" data-cake-price="780000">
+                <div class="cake-opt-image">
+                  <img src="assets/prod_pastries_2_raspberry_ice_cream.jpg" alt="Rose Celebration Cake">
+                </div>
+                <div class="cake-opt-info">
+                  <span class="cake-opt-title">Rose Celebration Cake</span>
+                  <span class="cake-opt-desc">Exquisite rose-infused sponge, fresh raspberries, edible gold leaf trim.</span>
+                  <span class="cake-opt-price">780,000đ</span>
+                </div>
+              </div>
+
+              <!-- Option 3 -->
+              <div class="cake-option-card" data-cake-id="cake-chocolat-extreme" data-cake-name="Chocolat Extrême" data-cake-image="assets/prod_pastries_3_vanilla_ice_cream.jpg" data-cake-price="820000">
+                <div class="cake-opt-image">
+                  <img src="assets/prod_pastries_3_vanilla_ice_cream.jpg" alt="Chocolat Extrême">
+                </div>
+                <div class="cake-opt-info">
+                  <span class="cake-opt-title">Chocolat Extrême</span>
+                  <span class="cake-opt-desc">Double Valrhona chocolate fudge cake, gold leaf flakes, and cocoa nib glaze.</span>
+                  <span class="cake-opt-price">820,000đ</span>
+                </div>
+              </div>
+
+              <!-- Option 4 -->
+              <div class="cake-option-card" data-cake-id="cake-matcha-garden" data-cake-name="Matcha Garden Gateau" data-cake-image="assets/la.jpg" data-cake-price="750000">
+                <div class="cake-opt-image">
+                  <img src="assets/la.jpg" alt="Matcha Garden Gateau">
+                </div>
+                <div class="cake-opt-info">
+                  <span class="cake-opt-title">Matcha Garden Gateau</span>
+                  <span class="cake-opt-desc">Premium Uji matcha sponge, white chocolate curls, and organic red bean cream.</span>
+                  <span class="cake-opt-price">750,000đ</span>
+                </div>
+              </div>
+
+              <!-- Option 5 -->
+              <div class="cake-option-card" data-cake-id="cake-fruit-saison" data-cake-name="Tarte aux Fruits" data-cake-image="assets/prod_pastries_6_assortiment__grande_escapade.jpg" data-cake-price="720000">
+                <div class="cake-opt-image">
+                  <img src="assets/prod_pastries_6_assortiment__grande_escapade.jpg" alt="Tarte aux Fruits">
+                </div>
+                <div class="cake-opt-info">
+                  <span class="cake-opt-title">Tarte aux Fruits de Saison</span>
+                  <span class="cake-opt-desc">Gourmet sweet pastry crust with vanilla bean pastry cream and glazed berries.</span>
+                  <span class="cake-opt-price">720,000đ</span>
+                </div>
+              </div>
+
+              <!-- Option 6 -->
+              <div class="cake-option-card" data-cake-id="cake-cafe-opera" data-cake-name="Café Opera Cake" data-cake-image="assets/prod_pastries_7_assortiment__casablanca__mon_amour.jpg" data-cake-price="850000">
+                <div class="cake-opt-image">
+                  <img src="assets/prod_pastries_7_assortiment__casablanca__mon_amour.jpg" alt="Café Opera Cake">
+                </div>
+                <div class="cake-opt-info">
+                  <span class="cake-opt-title">Café Opera Cake</span>
+                  <span class="cake-opt-desc">Traditional coffee & chocolate layer cake, espresso soak, gold leaf finish.</span>
+                  <span class="cake-opt-price">850,000đ</span>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+
+          <!-- Step 2: Choose Theme -->
+          <div class="customizer-step">
+            <h3 class="step-title"><span class="step-num">2</span>Select Card Style</h3>
+            <div class="card-theme-selector">
+              <button class="theme-btn active" data-theme="romantic">
+                <i class="fa-solid fa-heart"></i>
+                <span>Romantic</span>
+              </button>
+              <button class="theme-btn" data-theme="birthday">
+                <i class="fa-solid fa-cake-candles"></i>
+                <span>Birthday</span>
+              </button>
+              <button class="theme-btn" data-theme="thankyou">
+                <i class="fa-solid fa-seedling"></i>
+                <span>Thank You</span>
+              </button>
+              <button class="theme-btn" data-theme="justbecause">
+                <i class="fa-solid fa-face-smile-wink"></i>
+                <span>Just Because</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3: Card Color Palette -->
+          <div class="customizer-step">
+            <h3 class="step-title"><span class="step-num">3</span>Select Color Theme</h3>
+            <div class="card-color-selector">
+              <button class="color-btn active" data-color-name="Blush Pink" style="background-color: #FAF0EE; border: 2px solid var(--color-gold);" data-bg="#FAF0EE" data-text="#5E3F35" data-border="rgba(197, 168, 128, 0.4)"></button>
+              <button class="color-btn" data-color-name="Cream Ivory" style="background-color: #fbf7f0;" data-bg="#fbf7f0" data-text="#3D251E" data-border="rgba(197, 168, 128, 0.4)"></button>
+              <button class="color-btn" data-color-name="Champagne Gold" style="background-color: #FAF7F0; border-color: #C5A880;" data-bg="#FAF7F0" data-text="#3D251E" data-border="#C5A880"></button>
+              <button class="color-btn" data-color-name="Sage Mint" style="background-color: #E1EDE5;" data-bg="#E1EDE5" data-text="#3D251E" data-border="rgba(109, 142, 121, 0.4)"></button>
+              <button class="color-btn" data-color-name="Midnight Chocolate" style="background-color: #3D251E;" data-bg="#3D251E" data-text="#FAF0EE" data-border="#C5A880"></button>
+            </div>
+            <p class="color-selected-label">Palette: <span id="selected-color-name">Blush Pink</span></p>
+          </div>
+
+          <!-- Step 4: Write Note -->
+          <div class="customizer-step">
+            <h3 class="step-title"><span class="step-num">4</span>Add a little note ♡</h3>
+            <p class="step-subtitle">“Make your cake a little more personal.”</p>
+            
+            <div class="card-inputs-wrapper">
+              <div class="input-field-group">
+                <label for="card-message-input">Message</label>
+                <textarea id="card-message-input" maxlength="120" placeholder="Happy birthday, my love ♡"></textarea>
+                <div class="char-counter"><span id="message-char-count">0</span>/120</div>
+              </div>
+              <div class="input-field-group">
+                <label for="card-sender-input">From</label>
+                <input type="text" id="card-sender-input" maxlength="30" placeholder="Huyền">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Live Preview Panel -->
+        <div class="customizer-preview-panel">
+          <div class="preview-stage">
+            
+            <!-- Live Cake Display -->
+            <div class="preview-cake-container">
+              <img src="assets/bánh 1.png" alt="Cake Preview" id="preview-cake-img">
+              <div class="cake-pedestal"></div>
+            </div>
+            
+            <!-- Greeting Card (placed next to the cake) -->
+            <div class="preview-card-wrapper">
+              <div class="physical-card romantic" id="physical-greeting-card">
+                
+                <!-- Card Inner Borders & Decor -->
+                <div class="card-frame-border">
+                  
+                  <!-- Theme Icon and Flower Decor -->
+                  <div class="card-decor-top">
+                    <span class="card-theme-icon"><i class="fa-solid fa-heart"></i></span>
+                    <span class="card-decor-accent">✿</span>
+                  </div>
+
+                  <!-- Card Text Content Area -->
+                  <div class="card-content-body">
+                    <p class="card-message-text" id="card-message-display">Your message here ♡</p>
+                    <p class="card-sender-text" id="card-sender-display">— Huyền</p>
+                  </div>
+                  
+                  <!-- Card Bottom Sparkle / Signoff -->
+                  <div class="card-decor-bottom">
+                    <span class="card-sparkle">✦</span>
+                    <span class="card-signature">Crème House</span>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Preview Info Box -->
+          <div class="preview-summary-box">
+            <div class="summary-line">
+              <span class="summary-label">Selected Cake:</span>
+              <span class="summary-value" id="summary-cake-name">Strawberry Cloud Cake</span>
+            </div>
+            <div class="summary-line">
+              <span class="summary-label">Total Price:</span>
+              <span class="summary-value gold-price" id="summary-total-price">650,000đ</span>
+            </div>
+          </div>
+
+          <!-- Final Add to Cart Button -->
+          <div class="customizer-actions">
+            <button class="btn btn-luxury-full" id="btn-add-cake-card-to-cart">
+              <i class="fa-solid fa-gift"></i> Add this little note ♡
+            </button>
+            <div class="customizer-success-msg" id="customizer-success-toast" style="display:none;">
+              <i class="fa-solid fa-circle-check"></i> Your little note has been added ✓
+            </div>
+          </div>
+          
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PAGE 4: OUR STORY -->
+    <section id="page-cau-chuyen" class="page-view">
+      <div class="heritage-hero" style="background-image: linear-gradient(rgba(43, 24, 16, 0.45), rgba(43, 24, 16, 0.45)), url('assets/backer.jpeg'); min-height: 400px; display: flex; align-items: center; justify-content: center;">
+        <div class="heritage-hero-content text-center">
+          <span class="gold-caps" style="color: var(--color-gold); font-size: 0.85rem; letter-spacing: 4px; text-transform: uppercase; font-weight: 700;">Our Heritage</span>
+          <h1 style="font-family: var(--font-serif); font-size: 3.5rem; font-weight: 400; color: var(--color-white); margin-top: 10px; letter-spacing: 1px;">Crème House</h1>
+          <p style="font-size: 1.1rem; color: var(--color-pink-light); font-style: italic; font-weight: 300; margin-top: 10px;">Bringing Parisian Pastry Craft to Vietnam since 2026</p>
+        </div>
+      </div>
+
+      <!-- The Atelier Origins (Detailed Editorial Layout) -->
+      <div class="container section-spacing">
+        <div class="heritage-grid" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center;">
+          <div class="heritage-content" style="text-align: left;">
+            <span class="gold-caps" style="color: var(--color-gold); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 10px;">The Atelier Diary</span>
+            <h2 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-chocolate); font-weight: 400; line-height: 1.3; margin-bottom: 25px;">A Love Story of French Patisserie</h2>
+            <p style="font-size: 0.95rem; line-height: 1.8; color: var(--color-chocolate); margin-bottom: 20px; font-weight: 300;">
+              Crème House was founded in 2026 by a team of pastry chefs who shared a deep, romantic obsession with the refinement, heritage, and uncompromising standards of classic Parisian bakeries. Having trained in the legendary kitchens of Paris's Saint-Germain-des-Prés district, they set out to establish a sanctuary in Hanoi where baking is treated as high-end craftsmanship.
+            </p>
+            <p style="font-size: 0.95rem; line-height: 1.8; color: var(--color-chocolate); margin-bottom: 25px; font-weight: 300;">
+              We believe that fine pastry is far more than dessert—it is a sensory ritual. Our French wheat is imported directly to preserve its gluten elasticity, our butter is churned from fresh meadows in Normandy, and our sugar is milled to micro-crystals to ensure our fillings melt uniformly on the tongue.
+            </p>
+            <div style="border-left: 2px solid var(--color-gold); padding-left: 20px; font-family: var(--font-serif); font-style: italic; font-size: 1.15rem; color: var(--color-gold); margin-bottom: 20px; line-height: 1.6;">
+              "Baking is a conversation between temperature and patience. We do not rush our fermentation, nor do we compromise our ingredients. This is our promise to you."
+            </div>
+          </div>
+          <div class="heritage-image" style="background-image: url('assets/trom.jpeg'); background-size: cover; background-position: center; height: 500px; border-radius: 8px; border: 1px solid var(--color-border); box-shadow: var(--shadow-medium); position: relative;">
+            <div style="position: absolute; top: 15px; left: 15px; right: 15px; bottom: 15px; border: 1px solid rgba(197, 168, 128, 0.35); pointer-events: none; border-radius: 4px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ingredient & Craft Gallery -->
+      <div style="background-color: #FCFAF7; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); padding: 80px 0;">
+        <div class="container text-center">
+          <span class="gold-caps" style="color: var(--color-gold); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 10px;">Atelier Sourcing</span>
+          <h2 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 15px;">The Secrets in the Ingredients</h2>
+          <p class="subtitle" style="max-width: 600px; margin: 0 auto 50px; font-size: 0.9rem; color: var(--color-text-muted); font-style: italic;">
+            Each raw ingredient is selected under strict oversight from our master chefs, ensuring premium taste and texture.
+          </p>
+
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
+            <div style="background: var(--color-white); border: 1px solid var(--color-border); padding: 25px; border-radius: 6px; text-align: left; box-shadow: var(--shadow-small);">
+              <div style="background-image: url('assets/bo.jpeg'); background-size: cover; background-position: center; height: 180px; border-radius: 4px; margin-bottom: 20px;"></div>
+              <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-chocolate); font-weight: 500; margin-bottom: 10px;">Normandy Churned Butter</h4>
+              <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300;">Imported directly from French cooperatives, our grass-fed butter has a rich 82% fat content, providing the perfect flakiness and buttery aroma to our croissants.</p>
+            </div>
+            <div style="background: var(--color-white); border: 1px solid var(--color-border); padding: 25px; border-radius: 6px; text-align: left; box-shadow: var(--shadow-small);">
+              <div style="background-image: url('assets/va 2.jpeg'); background-size: cover; background-position: center; height: 180px; border-radius: 4px; margin-bottom: 20px;"></div>
+              <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-chocolate); font-weight: 500; margin-bottom: 10px;">Bourbon Vanilla Pods</h4>
+              <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300;">We source whole Bourbon vanilla beans from Madagascar orchards. Scraped by hand, the aromatic seeds infuse our crèmes with floral, sweet notes.</p>
+            </div>
+            <div style="background: var(--color-white); border: 1px solid var(--color-border); padding: 25px; border-radius: 6px; text-align: left; box-shadow: var(--shadow-small);">
+              <div style="background-image: url('assets/saw.jpeg'); background-size: cover; background-position: center; height: 180px; border-radius: 4px; margin-bottom: 20px;"></div>
+              <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-chocolate); font-weight: 500; margin-bottom: 10px;">Guérande Sea Salt</h4>
+              <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300;">Harvested by hand using wooden tools in the salt marshes of Brittany, these coarse sea salt crystals elevate our house-made liquid caramel fillings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Historical Timeline of Crème House -->
+      <div class="container section-spacing text-center">
+        <span class="gold-caps" style="color: var(--color-gold); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 10px;">Atelier Timeline</span>
+        <h2 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 50px;">The Evolution of Our Craft</h2>
+        
+        <div style="display: flex; flex-direction: column; gap: 40px; max-width: 800px; margin: 0 auto; text-align: left; position: relative;">
+          <!-- Vertical line divider -->
+          <div style="position: absolute; left: 30px; top: 10px; bottom: 10px; width: 1px; background-color: var(--color-border);"></div>
+          
+          <div style="display: flex; gap: 30px;">
+            <div style="background-color: var(--color-gold); color: var(--color-white); width: 62px; height: 62px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 1rem; z-index: 2; box-shadow: 0 4px 10px rgba(197, 168, 128, 0.3); flex-shrink: 0;">2024</div>
+            <div style="padding-top: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-chocolate); font-weight: 500; margin-bottom: 8px;">The Paris Training</h4>
+              <p style="font-size: 0.85rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300;">Chef Pierre Dubois completes his mastership under Parisian grand masters, analyzing the hydration ratios of meringues and standard cold-fermentation of flaky doughs.</p>
+            </div>
+          </div>
+          
+          <div style="display: flex; gap: 30px;">
+            <div style="background-color: var(--color-gold); color: var(--color-white); width: 62px; height: 62px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 1rem; z-index: 2; box-shadow: 0 4px 10px rgba(197, 168, 128, 0.3); flex-shrink: 0;">2025</div>
+            <div style="padding-top: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-chocolate); font-weight: 500; margin-bottom: 8px;">The Atelier Design</h4>
+              <p style="font-size: 0.85rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300;">Concept sketches are finalized for the Hanoi Salon de Thé. Custom equipment is imported from Toulouse to replicate precise heat convection for macaron crusts.</p>
+            </div>
+          </div>
+          
+          <div style="display: flex; gap: 30px;">
+            <div style="background-color: var(--color-gold); color: var(--color-white); width: 62px; height: 62px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 1rem; z-index: 2; box-shadow: 0 4px 10px rgba(197, 168, 128, 0.3); flex-shrink: 0;">2026</div>
+            <div style="padding-top: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--color-chocolate); font-weight: 500; margin-bottom: 8px;">The Hanoi Grand Opening</h4>
+              <p style="font-size: 0.85rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300;">Crème House opens its doors on Trang Tien street, providing the local pastry club with fresh butter croissants, macarons, and afternoon tea service daily.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: SALON DE THÉ (TEA SALON) -->
+    <section id="page-tra-chieu" class="page-view">
+      <div class="heritage-hero" style="background-image: linear-gradient(rgba(154, 188, 167, 0.45), rgba(154, 188, 167, 0.45)), url('assets/doi.jpeg'); min-height: 400px; display: flex; align-items: center; justify-content: center;">
+        <div class="heritage-hero-content text-center">
+          <span class="gold-caps" style="color: var(--color-sage-dark); font-size: 0.85rem; letter-spacing: 4px; text-transform: uppercase; font-weight: 700;">Salon Experience</span>
+          <h1 style="font-family: var(--font-serif); font-size: 3.5rem; font-weight: 400; color: var(--color-white); margin-top: 10px; letter-spacing: 1px;">Salon de Thé</h1>
+          <p style="font-size: 1.1rem; color: var(--color-white); font-style: italic; font-weight: 300; margin-top: 10px;">An elegant Parisian afternoon tea experience in Hanoi</p>
+        </div>
+      </div>
+
+      <!-- Description and Intro -->
+      <div class="container section-spacing text-center max-w-850">
+        <span class="gold-caps" style="color: var(--color-gold); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 10px;">Atelier Tea Table</span>
+        <h2 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 20px;">Enjoy Premium Tea & Confections</h2>
+        <p class="paragraph-lead" style="font-size: 1.05rem; line-height: 1.8; color: var(--color-chocolate); font-weight: 300; margin-bottom: 40px;">
+          Inspired by the classic salons of Paris, Salon de Thé by Crème House offers a peaceful, luxurious escape from Hanoi's bustling streets. Adorned with calming sage-green wall panelling, golden accents, and premium Italian marble tables, you will feel immediately transported to a boutique cafe off the Champs-Élysées.
+        </p>
+        
+        <div class="tea-experience-banner" style="background-image: url('assets/roi.jpeg'); height: 480px; background-size: cover; background-position: center; border-radius: 8px; box-shadow: var(--shadow-medium); position: relative; border: 1px solid var(--color-border); margin-bottom: 60px;">
+          <div style="position: absolute; top: 20px; left: 20px; right: 20px; bottom: 20px; border: 1px solid rgba(255, 255, 255, 0.35); pointer-events: none; border-radius: 4px;"></div>
+        </div>
+
+        <!-- Interactive Tea & Pastry Menu -->
+        <h2 style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 15px; margin-top: 20px;">The Tea Menu</h2>
+        <p class="subtitle" style="max-width: 600px; margin: 0 auto 50px; font-size: 0.9rem; color: var(--color-text-muted); font-style: italic;">
+          Carefully selected herbal blends and teas, paired precisely with our chef's macaron selections.
+        </p>
+
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; text-align: left; margin-bottom: 60px;">
+          <div style="background-color: #FCFAF7; padding: 25px; border-radius: 6px; border: 1px solid var(--color-border);">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; border-bottom: 1px dashed var(--color-border); padding-bottom: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-chocolate); font-weight: 500; margin: 0;">Marie-Antoinette Rose</h4>
+              <strong style="color: var(--color-gold); font-size: 1rem; font-family: var(--font-serif);">160,000đ</strong>
+            </div>
+            <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300; margin: 0;">Bespoke black tea blend infused with dried Damascus rose petals, sweet citrus peels, and fresh honey drops. Pair with: Rose Petal Macaron.</p>
+          </div>
+          <div style="background-color: #FCFAF7; padding: 25px; border-radius: 6px; border: 1px solid var(--color-border);">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; border-bottom: 1px dashed var(--color-border); padding-bottom: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-chocolate); font-weight: 500; margin: 0;">Jasmin Impérial</h4>
+              <strong style="color: var(--color-gold); font-size: 1rem; font-family: var(--font-serif);">140,000đ</strong>
+            </div>
+            <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300; margin: 0;">Organic whole-leaf jasmine green tea, boasting a refreshing floral aroma and a smooth vanilla finish. Pair with: Jasmine Tea Macaron.</p>
+          </div>
+          <div style="background-color: #FCFAF7; padding: 25px; border-radius: 6px; border: 1px solid var(--color-border);">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; border-bottom: 1px dashed var(--color-border); padding-bottom: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-chocolate); font-weight: 500; margin: 0;">Champs-Élysées Earl Grey</h4>
+              <strong style="color: var(--color-gold); font-size: 1rem; font-family: var(--font-serif);">150,000đ</strong>
+            </div>
+            <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300; margin: 0;">Aromatic Royal Bergamot infused black tea with a sharp citrus note that cuts through rich ganaches. Pair with: Dark Chocolate Macaron.</p>
+          </div>
+          <div style="background-color: #FCFAF7; padding: 25px; border-radius: 6px; border: 1px solid var(--color-border);">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; border-bottom: 1px dashed var(--color-border); padding-bottom: 8px;">
+              <h4 style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--color-chocolate); font-weight: 500; margin: 0;">Provence Lavender Dream</h4>
+              <strong style="color: var(--color-gold); font-size: 1rem; font-family: var(--font-serif);">140,000đ</strong>
+            </div>
+            <p style="font-size: 0.8rem; line-height: 1.6; color: var(--color-text-muted); font-weight: 300; margin: 0;">Caffeine-free organic blend of French lavender flowers, chamomile buds, and mint notes. Pair with: Lavender Honey Macaron.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Reservation Section -->
+        <div class="booking-section-wrapper" style="background-color: #FCFAF7; border: 1px solid var(--color-border); border-radius: 8px; padding: 45px; box-shadow: var(--shadow-small); text-align: left; max-width: 750px; margin: 0 auto;">
+          <div class="text-center" style="margin-bottom: 30px;">
+            <span class="gold-caps" style="color: var(--color-gold); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 10px;">Concierge Table Booking</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 10px;">Reserve Your Afternoon Tea Table</h3>
+            <p style="font-size: 0.82rem; color: var(--color-text-muted); max-width: 500px; margin: 0 auto; line-height: 1.5;">Our Royal Afternoon Tea set includes: 1 Tea pot of choice, 4 Macarons, 2 mini Croissants, 2 fruit tarts, and artisanal chocolates.</p>
+          </div>
+
+          <form id="tea-booking-form" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+            <div class="form-group">
+              <label for="tea-book-name" style="display: block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Your Name</label>
+              <input type="text" id="tea-book-name" required placeholder="Sophie Martin" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-white);">
+            </div>
+            <div class="form-group">
+              <label for="tea-book-phone" style="display: block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Phone Number</label>
+              <input type="tel" id="tea-book-phone" required placeholder="+84 901 234 567" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-white);">
+            </div>
+            <div class="form-group">
+              <label for="tea-book-date" style="display: block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Preferred Date</label>
+              <input type="date" id="tea-book-date" required style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-white);">
+            </div>
+            <div class="form-group">
+              <label for="tea-book-time" style="display: block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Preferred Time Slot</label>
+              <select id="tea-book-time" required style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-white); color: var(--color-chocolate);">
+                <option value="13:00 - 15:00">13:00 - 15:00</option>
+                <option value="15:30 - 17:30">15:30 - 17:30</option>
+                <option value="18:00 - 20:00">18:00 - 20:00</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="tea-book-guests" style="display: block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Number of Guests</label>
+              <select id="tea-book-guests" required style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-white); color: var(--color-chocolate);">
+                <option value="1 Guest">1 Guest</option>
+                <option value="2 Guests" selected>2 Guests</option>
+                <option value="3 Guests">3 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="5 Guests">5 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="tea-book-notes" style="display: block; font-size: 0.65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Special Occasion / Notes</label>
+              <input type="text" id="tea-book-notes" placeholder="Anniversary setup, vegetarian set, etc." style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-white);">
+            </div>
+            
+            <button type="submit" class="btn btn-luxury" style="grid-column: span 2; padding: 12px; margin-top: 10px; font-size: 0.85rem; letter-spacing: 2px;">SEND RESERVATION REQUEST</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: CONTACT -->
+    <section id="page-lien-he" class="page-view">
+      <div class="container section-spacing">
+        <h1 class="text-center section-title">Contact the Boutique</h1>
+        <p class="text-center text-muted max-w-600 margin-auto margin-bottom-40">If you have inquiries, custom catering requests, or feedback, please send us a message or visit our boutique.</p>
+        
+        <div class="contact-grid">
+          
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <h3>Send Us a Message</h3>
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" required placeholder="e.g., Jane Doe">
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" required placeholder="name@example.com">
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" required placeholder="e.g., +84 90 123 4567">
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="5" required placeholder="Write your message here..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-luxury-dark-full">SEND MESSAGE</button>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info-panel">
+            <h3>Our Boutique</h3>
+            
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot gold-icon"></i>
+              <div>
+                <h5>Boutique & Salon de Thé</h5>
+                <p>38 Trang Tien, Hoan Kiem District, Hanoi, Vietnam</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fa-solid fa-phone gold-icon"></i>
+              <div>
+                <h5>Customer Hotline</h5>
+                <p>985 - 888 - 658</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fa-solid fa-envelope gold-icon"></i>
+              <div>
+                <h5>Concierge Email</h5>
+                <p>contact@cremehouse.vn</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fa-solid fa-clock gold-icon"></i>
+              <div>
+                <h5>Opening Hours</h5>
+                <p>Monday - Sunday: 07:30 - 22:00</p>
+              </div>
+            </div>
+            
+            <!-- Map placeholder / graphic -->
+            <div class="map-graphic-luxury">
+              <i class="fa-regular fa-map"></i>
+              <span>Open Google Maps</span>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 7: PRODUCT DETAILS -->
+    <section id="page-chi-tiet-san-pham" class="page-view">
+      <div class="container section-spacing">
+        <a href="#cua-hang" class="back-to-shop-btn" style="text-decoration: none; font-size: 0.8rem; font-weight: 700; letter-spacing: 2px; color: var(--color-gold);"><i class="fa-solid fa-arrow-left"></i> BACK TO COLLECTIONS</a>
+        
+        <div class="product-detail-container margin-top-40">
+          
+          <!-- Column 1: Vertical Gallery Thumbnails -->
+          <div class="product-gallery-thumbs" id="detail-gallery-thumbs">
+            <!-- Dynamic thumbnails go here -->
+          </div>
+          
+          <!-- Column 2: Main Featured Image -->
+          <div class="product-gallery-main" id="detail-gallery-main">
+            <!-- Main image goes here -->
+          </div>
+          
+          <!-- Column 3: Info & Custom Flavor Breakdown -->
+          <div class="product-info-column">
+            <span class="product-breadcrumb" id="detail-breadcrumb">Crème House Collection</span>
+            <h1 class="product-detail-title" id="detail-title">Loading Product...</h1>
+            <div class="product-detail-price" id="detail-price">0đ</div>
+            
+            <p class="product-detail-desc" id="detail-desc">Loading details...</p>
+            
+            <!-- Box Contents / Flavors Breakdown (Like the user's screenshot) -->
+            <div class="box-contents-breakdown" id="detail-breakdown-box" style="display: none;">
+              <h4 class="breakdown-title">BOX ASSORTMENT BREAKDOWN</h4>
+              <div class="flavors-grid" id="detail-flavors-grid">
+                <!-- Renders dynamically -->
+              </div>
+            </div>
+            
+            <!-- Add to Cart controls -->
+            <div class="detail-actions" style="margin-top: 20px;">
+              <div class="quantity-selector">
+                <button class="qty-btn" id="detail-qty-minus">-</button>
+                <input type="number" value="1" min="1" class="qty-input" id="detail-qty-input" readonly>
+                <button class="qty-btn" id="detail-qty-plus">+</button>
+              </div>
+              <button class="btn btn-luxury-dark-full" id="detail-add-to-cart-btn" style="flex: 1; padding: 12px 25px;">ADD TO BAG</button>
+            </div>
+            
+            <div class="shipping-info-snippet" style="display: flex; align-items: center; gap: 15px; margin-top: 30px; padding: 15px; background-color: var(--color-ivory); border-radius: 4px; border: 1px solid var(--color-border); font-size: 0.8rem; color: var(--color-chocolate);">
+              <i class="fa-solid fa-truck-fast gold-icon" style="font-size: 1.2rem;"></i>
+              <span>Complimentary chilled courier delivery in Hanoi & HCMC for orders above 500,000đ.</span>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 8: POLICY & INFO VIEWS -->
+    <section id="page-chinh-sach" class="page-view">
+      <div class="container section-spacing max-w-800">
+        <h1 class="section-title text-center" id="policy-title">Policy & Information</h1>
+        <div class="vintage-divider">
+          <span class="line"></span>
+          <span class="diamond">✦</span>
+          <span class="line"></span>
+        </div>
+        <div class="policy-content-body" id="policy-content" style="margin-top: 40px; line-height: 1.8; color: var(--color-chocolate);">
+          <!-- Dynamic policy HTML content -->
+        </div>
+        <div class="text-center margin-top-40">
+          <a href="#cua-hang" class="btn btn-luxury">Return to Boutique</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 8.5: JOURNAL DE CRÈME (ONLINE DIARY / BLOG) -->
+    <section id="page-journal" class="page-view">
+      <div class="container section-spacing max-w-1100">
+        <div class="text-center">
+          <span class="gold-caps">Le Journal de Crème</span>
+          <h1 class="section-title">Journal & Baking Diary</h1>
+          <p class="subtitle" style="font-style: italic; max-width: 600px; margin: 0 auto; color: var(--color-text-muted);">
+            Step inside our private atelier. Read about our heritage, pastry pairings, and hand-crafted baking secrets.
+          </p>
+          <div class="vintage-divider">
+            <span class="line"></span>
+            <span class="diamond">✦</span>
+            <span class="line"></span>
+          </div>
+        </div>
+
+        <!-- Community & Stats Dashboard Row -->
+        <div class="journal-community-row" style="margin-top: 40px; display: grid; grid-template-columns: 2fr 1fr; gap: 30px;">
+          <!-- Left: Subscriptions and Stats -->
+          <div class="journal-stats-card" style="background-color: var(--color-white); border: 1px solid var(--color-border); padding: 30px; border-radius: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <h3 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 10px;">Atelier Community Dashboard</h3>
+              <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 20px;">Join our luxury club for seasonal tasting menus and private chef recipes.</p>
+            </div>
+            
+            <div class="journal-stats-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); padding: 15px 0; margin-bottom: 20px;">
+              <div class="stat-box" style="text-align: center;">
+                <span style="font-size: 0.75rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 1px; display: block;">Followers</span>
+                <strong id="journal-stat-followers" style="font-size: 1.4rem; color: var(--color-gold); font-family: var(--font-serif);">1,280</strong>
+              </div>
+              <div class="stat-box" style="text-align: center;">
+                <span style="font-size: 0.75rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 1px; display: block;">Likes</span>
+                <strong id="journal-stat-likes" style="font-size: 1.4rem; color: var(--color-gold); font-family: var(--font-serif);">4,250</strong>
+              </div>
+              <div class="stat-box" style="text-align: center;">
+                <span style="font-size: 0.75rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 1px; display: block;">Subscribers</span>
+                <strong id="journal-stat-subscribers" style="font-size: 1.4rem; color: var(--color-gold); font-family: var(--font-serif);">850</strong>
+              </div>
+              <div class="stat-box" style="text-align: center;">
+                <span style="font-size: 0.75rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 1px; display: block;">Views</span>
+                <strong id="journal-stat-views" style="font-size: 1.4rem; color: var(--color-gold); font-family: var(--font-serif);">12,400</strong>
+              </div>
+            </div>
+
+            <!-- Inline email subscription form -->
+            <div class="journal-sub-form" style="display: flex; gap: 10px;">
+              <input type="email" id="journal-sub-email" placeholder="Enter your email to subscribe..." style="flex: 1; padding: 10px 15px; border: 1px solid var(--color-border); border-radius: 4px; outline: none; font-size: 0.85rem; background-color: var(--color-ivory);">
+              <button id="btn-journal-sub" class="btn btn-luxury" style="padding: 10px 20px;">Subscribe</button>
+            </div>
+          </div>
+
+          <!-- Right: 5 Elite Followers Widget -->
+          <div class="journal-followers-card" style="background-color: var(--color-white); border: 1px solid var(--color-border); padding: 30px; border-radius: 8px;">
+            <h3 style="font-family: var(--font-serif); font-size: 1.3rem; color: var(--color-chocolate); font-weight: 400; margin-bottom: 20px;">Top Followers</h3>
+            <div class="followers-list" style="display: flex; flex-direction: column; gap: 15px;">
+              <div class="follower-item" style="display: flex; align-items: center; gap: 12px;">
+                <div class="avatar" style="background-color: var(--color-blush); color: var(--color-chocolate); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem;">SM</div>
+                <div style="display: flex; flex-direction: column;">
+                  <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-chocolate);">Sophie Martin</span>
+                  <span style="font-size: 0.7rem; color: var(--color-text-muted);">Macaron Connoisseur</span>
+                </div>
+              </div>
+              <div class="follower-item" style="display: flex; align-items: center; gap: 12px;">
+                <div class="avatar" style="background-color: var(--color-ivory); color: var(--color-gold); border: 1px solid var(--color-gold); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem;">NL</div>
+                <div style="display: flex; flex-direction: column;">
+                  <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-chocolate);">Nguyễn Thị Lan</span>
+                  <span style="font-size: 0.7rem; color: var(--color-text-muted);">Pâtisserie Critic</span>
+                </div>
+              </div>
+              <div class="follower-item" style="display: flex; align-items: center; gap: 12px;">
+                <div class="avatar" style="background-color: var(--color-blush); color: var(--color-chocolate); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem;">JD</div>
+                <div style="display: flex; flex-direction: column;">
+                  <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-chocolate);">Jean-Pierre Dupont</span>
+                  <span style="font-size: 0.7rem; color: var(--color-text-muted);">Chocolatier Collector</span>
+                </div>
+              </div>
+              <div class="follower-item" style="display: flex; align-items: center; gap: 12px;">
+                <div class="avatar" style="background-color: var(--color-ivory); color: var(--color-gold); border: 1px solid var(--color-gold); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem;">TH</div>
+                <div style="display: flex; flex-direction: column;">
+                  <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-chocolate);">Trần Thanh Hằng</span>
+                  <span style="font-size: 0.7rem; color: var(--color-text-muted);">Afternoon Tea VIP</span>
+                </div>
+              </div>
+              <div class="follower-item" style="display: flex; align-items: center; gap: 12px;">
+                <div class="avatar" style="background-color: var(--color-blush); color: var(--color-chocolate); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem;">MA</div>
+                <div style="display: flex; flex-direction: column;">
+                  <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-chocolate);">Marcus Aurelius</span>
+                  <span style="font-size: 0.7rem; color: var(--color-text-muted);">Fine Food Collector</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 Blog Posts Grid -->
+        <div class="journal-posts-grid" id="journal-posts-container" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 50px;">
+          <!-- Post cards will be rendered dynamically by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Reading Modal Overlay -->
+    <div id="journal-modal" class="modal-overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(61,37,30,0.6); z-index: 2000; align-items: center; justify-content: center;">
+      <div class="modal-content journal-modal-content" style="background: var(--color-white); max-width: 750px; width: 90%; max-height: 85vh; overflow-y: auto; padding: 40px; border-radius: 8px; position: relative; border: 1px solid var(--color-gold); box-shadow: var(--shadow-medium);">
+        <button id="btn-close-journal-modal" class="btn-close-modal" style="position: absolute; top: 20px; right: 20px; font-size: 2rem; background: none; border: none; color: var(--color-gold); cursor: pointer;">&times;</button>
+        <div id="journal-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- PAGE 9: ACCOUNT & PROFILE (LOGIN/REGISTER) -->
+    <section id="page-tai-khoan" class="page-view">
+      <div class="container section-spacing max-w-900">
+        
+        <!-- Logged Out View (Forms & Photo Panel) -->
+        <div id="auth-forms-container" class="auth-card-split" style="display: flex; background-color: var(--color-white); border-radius: 4px; border: 1px solid var(--color-border); box-shadow: var(--shadow-luxury); overflow: hidden; min-height: 520px;">
+          
+          <!-- Left side: Pastries Image panel -->
+          <div class="auth-image-panel" style="flex: 1; position: relative; background-image: linear-gradient(rgba(43, 24, 16, 0.20), rgba(43, 24, 16, 0.55)), url('assets/cheri.jpeg'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: flex-end; padding: 40px; color: var(--color-white);">
+            <div class="auth-panel-content" style="z-index: 2;">
+              <span class="gold-caps" style="color: var(--color-gold); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; margin-bottom: 10px; display: inline-block;">Crème Privileges</span>
+              <h2 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 500; line-height: 1.2; margin-bottom: 15px; letter-spacing: 0.5px; color: var(--color-white);">Indulge in Parisian Perfection</h2>
+              <p style="font-size: 0.82rem; opacity: 0.9; line-height: 1.6; font-weight: 300;">Become a member of the Crème Club to track orders, receive custom flavor recommendations, and enjoy complimentary chilled boutique deliveries.</p>
+            </div>
+            <!-- Vintage golden border frame overlay inside panel -->
+            <div style="position: absolute; top: 15px; left: 15px; right: 15px; bottom: 15px; border: 1px solid rgba(212, 175, 55, 0.35); pointer-events: none; border-radius: 2px; z-index: 1;"></div>
+          </div>
+          
+          <!-- Right side: Auth forms -->
+          <div class="auth-form-panel" style="flex: 1.1; padding: 45px; display: flex; flex-direction: column; justify-content: center;">
+            <div class="auth-tabs" style="display: flex; border-bottom: 1px solid var(--color-border); margin-bottom: 25px;">
+              <button class="auth-tab-btn active" id="tab-login" style="flex: 1; padding: 12px; background: none; border: none; font-family: var(--font-serif); font-size: 1.1rem; cursor: pointer; color: var(--color-chocolate); border-bottom: 2px solid transparent; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">Sign In</button>
+              <button class="auth-tab-btn" id="tab-register" style="flex: 1; padding: 12px; background: none; border: none; font-family: var(--font-serif); font-size: 1.1rem; cursor: pointer; color: var(--color-text-muted); border-bottom: 2px solid transparent; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">Register</button>
+            </div>
+            
+            <!-- Sign In Form -->
+            <form id="login-form" class="auth-form active" style="display: block;">
+              <h3 class="auth-title" style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-chocolate); margin-bottom: 8px; font-weight: 500; text-align: left;">Welcome Back</h3>
+              <p class="auth-subtitle" style="color: var(--color-text-muted); font-size: 0.8rem; margin-bottom: 20px; line-height: 1.4; text-align: left;">Sign in to check your order history and manage your delivery details.</p>
+              <div class="form-group" style="margin-bottom: 15px; text-align: left;">
+                <label for="login-email" style="display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Email Address</label>
+                <input type="email" id="login-email" required placeholder="name@example.com" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-ivory);">
+              </div>
+              <div class="form-group" style="margin-bottom: 20px; text-align: left;">
+                <label for="login-password" style="display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Password</label>
+                <input type="password" id="login-password" required placeholder="Enter password" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-ivory);">
+              </div>
+              <button type="submit" class="btn btn-luxury-dark-full" style="width: 100%; padding: 12px 20px; font-size: 0.8rem; letter-spacing: 2px;">SIGN IN</button>
+            </form>
+            
+            <!-- Register Form -->
+            <form id="register-form" class="auth-form" style="display: none;">
+              <h3 class="auth-title" style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-chocolate); margin-bottom: 8px; font-weight: 500; text-align: left;">Create an Account</h3>
+              <p class="auth-subtitle" style="color: var(--color-text-muted); font-size: 0.8rem; margin-bottom: 20px; line-height: 1.4; text-align: left;">Sign up to join the Crème Club for exclusive invitations and custom tea tables.</p>
+              <div class="form-group" style="margin-bottom: 15px; text-align: left;">
+                <label for="reg-name" style="display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Full Name</label>
+                <input type="text" id="reg-name" required placeholder="Jane Doe" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-ivory);">
+              </div>
+              <div class="form-group" style="margin-bottom: 15px; text-align: left;">
+                <label for="reg-email" style="display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Email Address</label>
+                <input type="email" id="reg-email" required placeholder="name@example.com" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-ivory);">
+              </div>
+              <div class="form-group" style="margin-bottom: 20px; text-align: left;">
+                <label for="reg-password" style="display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-chocolate); margin-bottom: 6px;">Password</label>
+                <input type="password" id="reg-password" required placeholder="Create password (min 6 characters)" style="width: 100%; padding: 10px; border: 1px solid var(--color-border); border-radius: 4px; font-size: 0.85rem; outline: none; background-color: var(--color-ivory);">
+              </div>
+              <button type="submit" class="btn btn-luxury-dark-full" style="width: 100%; padding: 12px 20px; font-size: 0.8rem; letter-spacing: 2px;">CREATE ACCOUNT</button>
+            </form>
+          </div>
+        </div>
+        
+        <!-- Logged In View (Dashboard & Order History) -->
+        <div id="account-dashboard-container" class="account-dashboard" style="display: none; background-color: var(--color-white); padding: 40px; border-radius: 4px; border: 1px solid var(--color-border); box-shadow: var(--shadow-luxury);">
+          <div class="dashboard-header text-center">
+            <span class="gold-caps" style="display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 2px; color: var(--color-gold); margin-bottom: 10px;">Crème Club Member</span>
+            <h1 id="user-welcome-title" style="font-family: var(--font-serif); font-size: 2.2rem; color: var(--color-chocolate); margin-bottom: 5px; font-weight: 500;">Bonjour, Guest!</h1>
+            <p id="user-email-subtitle" style="color: var(--color-text-muted); font-size: 0.85rem;">guest@cremehouse.vn</p>
+            <button class="btn btn-border" id="btn-logout" style="margin-top: 20px; padding: 8px 25px; font-size: 0.72rem;">Sign Out</button>
+          </div>
+          
+          <div class="dashboard-content" style="margin-top: 40px;">
+            <h3 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--color-chocolate); margin-bottom: 20px; border-bottom: 1px solid var(--color-border); padding-bottom: 10px;">Order History</h3>
+            <div class="order-history-table-wrapper" id="order-history-table-wrapper">
+              <!-- Orders render dynamically -->
+            </div>
+          </div>
+        </div>
+        
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- PAGE 10: CHECKOUT PAGE -->
+    <section id="page-checkout" class="page-view">
+      <div class="container section-spacing">
+        <h1 class="section-title text-center">Checkout</h1>
+        <div class="vintage-divider">
+          <span class="line"></span>
+          <span class="diamond">✦</span>
+          <span class="line"></span>
+        </div>
+        
+        <div class="checkout-grid">
+          <!-- Left Column: Checkout Forms -->
+          <div class="checkout-forms-column">
+            <form id="checkout-main-form" novalidate>
+              
+              <!-- Customer Info Block -->
+              <div class="checkout-step-block">
+                <h3 class="checkout-step-heading">Customer Information</h3>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="checkout-name">Full Name <span class="required">*</span></label>
+                    <input type="text" id="checkout-name" required placeholder="Jane Doe">
+                    <span class="error-message" id="error-name">Please enter your full name.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="checkout-email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="checkout-email" required placeholder="jane.doe@example.com">
+                    <span class="error-message" id="error-email">Please enter a valid email address.</span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-phone">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="checkout-phone" required placeholder="e.g. 0912345678">
+                  <span class="error-message" id="error-phone">Please enter your phone number.</span>
+                </div>
+              </div>
+              
+              <!-- Delivery Info Block -->
+              <div class="checkout-step-block">
+                <h3 class="checkout-step-heading">Delivery Information</h3>
+                <div class="form-group">
+                  <label for="checkout-address">Delivery Address <span class="required">*</span></label>
+                  <input type="text" id="checkout-address" required placeholder="Street address, building, apartment number">
+                  <span class="error-message" id="error-address">Please enter your delivery address.</span>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="checkout-district">District <span class="required">*</span></label>
+                    <input type="text" id="checkout-district" required placeholder="e.g. Hoan Kiem">
+                    <span class="error-message" id="error-district">Please enter your district.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="checkout-city">City <span class="required">*</span></label>
+                    <input type="text" id="checkout-city" required placeholder="e.g. Hanoi">
+                    <span class="error-message" id="error-city">Please enter your city.</span>
+                  </div>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="checkout-date">Delivery Date <span class="required">*</span></label>
+                    <input type="date" id="checkout-date" required>
+                    <span class="error-message" id="error-date">Please select a delivery date.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="checkout-time">Preferred Delivery Time <span class="required">*</span></label>
+                    <select id="checkout-time" required>
+                      <option value="" disabled selected>Select time window</option>
+                      <option value="09:00 - 12:00">Morning (09:00 - 12:00)</option>
+                      <option value="12:00 - 15:00">Early Afternoon (12:00 - 15:00)</option>
+                      <option value="15:00 - 18:00">Late Afternoon (15:00 - 18:00)</option>
+                      <option value="18:00 - 21:00">Evening (18:00 - 21:00)</option>
+                    </select>
+                    <span class="error-message" id="error-time">Please select a delivery window.</span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-note">Delivery Note (Optional)</label>
+                  <textarea id="checkout-note" rows="3" placeholder="Instructions for our delivery concierge..."></textarea>
+                </div>
+              </div>
+              
+              <!-- Payment Methods Block -->
+              <div class="checkout-step-block">
+                <h3 class="checkout-step-heading">Select Payment Method</h3>
+                
+                <div class="payment-methods-list">
+                  <!-- Credit Card Card -->
+                  <label class="payment-method-option" for="pay-method-card">
+                    <input type="radio" name="payment-method" id="pay-method-card" value="card" checked>
+                    <div class="payment-option-inner">
+                      <span class="radio-dot"></span>
+                      <div class="payment-option-details">
+                        <strong>Credit / Debit Card</strong>
+                        <p>Secure online card processing</p>
+                      </div>
+                      <i class="fa-solid fa-credit-card payment-icon"></i>
+                    </div>
+                  </label>
+                  
+                  <!-- QR Card -->
+                  <label class="payment-method-option" for="pay-method-qr">
+                    <input type="radio" name="payment-method" id="pay-method-qr" value="qr">
+                    <div class="payment-option-inner">
+                      <span class="radio-dot"></span>
+                      <div class="payment-option-details">
+                        <strong>QR Code Payment</strong>
+                        <p>Instant transfer via banking QR</p>
+                      </div>
+                      <i class="fa-solid fa-qrcode payment-icon"></i>
+                    </div>
+                  </label>
+                  
+                  <!-- COD Card -->
+                  <label class="payment-method-option" for="pay-method-cod">
+                    <input type="radio" name="payment-method" id="pay-method-cod" value="cod">
+                    <div class="payment-option-inner">
+                      <span class="radio-dot"></span>
+                      <div class="payment-option-details">
+                        <strong>Cash on Delivery (COD)</strong>
+                        <p>Pay with cash upon arrival</p>
+                      </div>
+                      <i class="fa-solid fa-hand-holding-dollar payment-icon"></i>
+                    </div>
+                  </label>
+                </div>
+                
+                <!-- Credit Card Form Container -->
+                <div id="payment-card-details-form" class="payment-subform">
+                  <div class="form-group">
+                    <label for="card-name">Cardholder Name <span class="required">*</span></label>
+                    <input type="text" id="card-name" placeholder="JANE DOE">
+                    <span class="error-message" id="error-card-name">Please enter the cardholder's name.</span>
+                  </div>
+                  <div class="form-group">
+                    <label for="card-number">Card Number <span class="required">*</span></label>
+                    <input type="text" id="card-number" placeholder="4000 1234 5678 9010" maxlength="19">
+                    <span class="error-message" id="error-card-number">Please enter a valid 16-digit card number.</span>
+                  </div>
+                  <div class="form-row-2">
+                    <div class="form-group">
+                      <label for="card-expiry">Expiry Date <span class="required">*</span></label>
+                      <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5">
+                      <span class="error-message" id="error-card-expiry">Please enter expiration date (MM/YY).</span>
+                    </div>
+                    <div class="form-group">
+                      <label for="card-cvv">CVV <span class="required">*</span></label>
+                      <input type="password" id="card-cvv" placeholder="***" maxlength="4">
+                      <span class="error-message" id="error-card-cvv">Please enter 3 or 4 digit CVV.</span>
+                    </div>
+                  </div>
+                  <div class="secure-badge">
+                    <i class="fa-solid fa-lock"></i> SSL Secured 256-bit Payment Connection
+                  </div>
+                </div>
+                
+                <!-- QR Code Display Container -->
+                <div id="payment-qr-details-block" class="payment-subform" style="display: none; text-align: center;">
+                  <div class="vnpay-qr-card">
+                    <!-- VNPay Header Bar -->
+                    <div class="vnpay-header">
+                      <div class="vnpay-logo-text">VN<span>PAY</span> <span style="font-weight: 300; font-size: 1.1rem; color: #fff;">QR</span></div>
+                      <div class="vnpay-sub">Scan QR Code to Pay</div>
+                    </div>
+                    
+                    <div class="vnpay-body">
+                      <div class="vnpay-merchant-name">Merchant: <strong>Crème House</strong></div>
+                      
+                      <!-- QR Image Container -->
+                      <div class="vnpay-qr-container">
+                        <img src="assets/vnpay_qr.png" alt="VNPAY QR Code" style="display: block; width: 180px; height: auto; margin: 0 auto;">
+                      </div>
+                      
+                      <div class="vnpay-meta">
+                        <div class="vnpay-meta-line">
+                          <span>Order ID:</span>
+                          <strong id="qr-order-id">CRH-Pending</strong>
+                        </div>
+                        <div class="vnpay-meta-line">
+                          <span>Total Amount:</span>
+                          <strong id="qr-order-total" class="vnpay-amount">0đ</strong>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- VNPay Footer -->
+                    <div class="vnpay-footer">
+                      <div class="vnpay-footer-title">SCAN QR CODE VIA MOBILE APP</div>
+                      <p class="vnpay-footer-desc">Use Mobile Banking or E-Wallet to scan the code</p>
+                      <div class="vnpay-bank-logos">
+                        <span class="bank-tag text-vcb">VCB</span>
+                        <span class="bank-tag text-tcb">TCB</span>
+                        <span class="bank-tag text-bidv">BIDV</span>
+                        <span class="bank-tag text-ctg">CTG</span>
+                        <span class="bank-tag text-vpb">VPB</span>
+                        <span class="bank-tag text-acb">ACB</span>
+                        <span class="bank-tag text-vnpay">VNPAY</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="qr-countdown-container">
+                    <div class="timer-countdown" id="qr-timer">05:00</div>
+                    <div class="timer-status">
+                      <i class="fa-solid fa-spinner fa-spin"></i> Waiting for payment...
+                    </div>
+                  </div>
+                  <div class="qr-simulation-controls" style="margin-top: 15px;">
+                    <button type="button" class="btn btn-luxury-dark-full" id="btn-sim-qr-success" style="width: 100%; font-size: 0.8rem; letter-spacing: 1px; padding: 10px;">I Have Completed My Payment</button>
+                    <button type="button" class="btn btn-border btn-sim-failed" id="btn-sim-qr-failed" style="display: none;">Simulate Payment Failed</button>
+                  </div>
+                </div>
+                
+                <!-- COD Container -->
+                <div id="payment-cod-details-block" class="payment-subform" style="display: none;">
+                  <div class="cod-instruction">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p><strong>You will pay when your order is delivered.</strong> Please prepare exact cash for our concierge courier upon arrival. No pre-payment processing is required.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-luxury-dark-full btn-place-order" id="btn-submit-order">PLACE ORDER</button>
+            </form>
+          </div>
+          
+          <!-- Right Column: Order Summary -->
+          <div class="checkout-summary-column">
+            <div class="checkout-summary-sticky">
+              <h3 class="summary-header">Your Order</h3>
+              
+              <div class="summary-items-list" id="checkout-summary-items">
+                <!-- Populated dynamically by JS -->
+              </div>
+              
+              <div class="summary-cost-breakdown">
+                <div class="cost-line">
+                  <span>Subtotal</span>
+                  <span id="checkout-subtotal">0đ</span>
+                </div>
+                <div class="cost-line">
+                  <span>Delivery</span>
+                  <span id="checkout-delivery">0đ</span>
+                </div>
+                <div class="cost-line total-line">
+                  <span>Total</span>
+                  <span id="checkout-total">0đ</span>
+                </div>
+              </div>
+              
+              <div class="checkout-concierge-help">
+                <i class="fa-solid fa-bell-concierge"></i>
+                <p>Need assistance? Contact our gourmet concierge at <strong>1900 6482</strong> for bespoke tea room planning.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 11: PAYMENT PROCESSING SCREEN -->
+    <section id="page-payment-processing" class="page-view">
+      <div class="container section-spacing text-center max-w-600">
+        <div class="processing-card">
+          <div class="spinner-container">
+            <div class="luxury-spinner"></div>
+          </div>
+          <span class="gold-caps">Secure Payment</span>
+          <h2 class="processing-heading">Processing your payment...</h2>
+          <p class="processing-sub">Please do not refresh the page or click back. We are securely validating your payment details with your card institution.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 12: PAYMENT SUCCESS SCREEN -->
+    <section id="page-payment-success" class="page-view">
+      <div class="container section-spacing text-center max-w-700">
+        <div class="confirmation-card">
+          <div class="success-icon-badge">✓</div>
+          <span class="gold-caps">Merci Beaucoup</span>
+          <h2 class="confirmation-title">Payment Successful</h2>
+          <p class="confirmation-desc">Thank you for choosing Crème House. Your order has been registered, and our pastry team is already curating your selection.</p>
+          
+          <div class="confirmation-summary-details">
+            <div class="detail-row">
+              <span>Order Number:</span>
+              <strong id="success-order-id">CRH-20260812-00421</strong>
+            </div>
+            <div class="detail-row">
+              <span>Payment:</span>
+              <strong id="success-order-status" class="green-text">Paid</strong>
+            </div>
+            <div class="detail-row">
+              <span>Method:</span>
+              <strong id="success-order-method">Credit Card</strong>
+            </div>
+            <div class="detail-row">
+              <span>Total:</span>
+              <strong id="success-order-total" class="gold-text">0đ</strong>
+            </div>
+          </div>
+          
+          <div class="confirmation-actions">
+            <a href="#order-tracking" class="btn btn-luxury-dark" id="btn-success-track-order">View Order Status</a>
+            <a href="#trang-chu" class="btn btn-border">Continue Shopping</a>
+            <button class="btn btn-border" id="btn-success-download-receipt"><i class="fa-solid fa-file-pdf"></i> Download Receipt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 13: PAYMENT FAILED SCREEN -->
+    <section id="page-payment-failed" class="page-view">
+      <div class="container section-spacing text-center max-w-700">
+        <div class="failed-card">
+          <div class="failed-icon-badge">&times;</div>
+          <span class="gold-caps">Transaction Error</span>
+          <h2 class="failed-title">Payment Failed</h2>
+          <p class="failed-desc">Unfortunately, your payment could not be completed by your financial institution. Please try again or select a different payment option.</p>
+          
+          <div class="failed-error-box">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span id="failed-error-reason">Declined: Insufficient funds or card restriction.</span>
+          </div>
+          
+          <div class="failed-actions">
+            <button class="btn btn-luxury-dark" id="btn-failed-try-again">Try Again</button>
+            <button class="btn btn-border" id="btn-failed-change-method">Change Payment Method</button>
+            <a href="#checkout" class="btn btn-border">Back to Checkout</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 14: ORDER TRACKING SCREEN -->
+    <section id="page-order-tracking" class="page-view">
+      <div class="container section-spacing max-w-800">
+        <h1 class="section-title text-center">Track Your Order</h1>
+        <div class="vintage-divider">
+          <span class="line"></span>
+          <span class="diamond">✦</span>
+          <span class="line"></span>
+        </div>
+        
+        <div class="tracking-card">
+          <div class="tracking-meta">
+            <div>
+              <span>Order ID:</span>
+              <strong id="tracking-order-id">CRH-20260812-00421</strong>
+            </div>
+            <div>
+              <span>Estimated Delivery:</span>
+              <strong id="tracking-delivery-time">Today, 15:00 - 18:00</strong>
+            </div>
+          </div>
+          
+          <!-- Vertical Timeline -->
+          <div class="timeline-container">
+            
+            <!-- Node 1 -->
+            <div class="timeline-node active" id="node-confirmed">
+              <div class="node-icon-wrapper">
+                <i class="fa-solid fa-receipt"></i>
+              </div>
+              <div class="node-content">
+                <h4>Order Confirmed</h4>
+                <p>Your order has been validated by our concierge courier team.</p>
+                <span class="node-time" id="time-confirmed">19:35</span>
+              </div>
+            </div>
+            
+            <!-- Node 2 -->
+            <div class="timeline-node" id="node-preparing">
+              <div class="node-icon-wrapper">
+                <i class="fa-solid fa-blender"></i>
+              </div>
+              <div class="node-content">
+                <h4>Preparing</h4>
+                <p>Ingredients are being weighted and mixed by our master bakers.</p>
+                <span class="node-time" id="time-preparing">--:--</span>
+              </div>
+            </div>
+            
+            <!-- Node 3 -->
+            <div class="timeline-node" id="node-baking">
+              <div class="node-icon-wrapper">
+                <i class="fa-solid fa-fire-burner"></i>
+              </div>
+              <div class="node-content">
+                <h4>Baking</h4>
+                <p>Pastries and croissants are currently baking in our deck ovens.</p>
+                <span class="node-time" id="time-baking">--:--</span>
+              </div>
+            </div>
+            
+            <!-- Node 4 -->
+            <div class="timeline-node" id="node-delivery">
+              <div class="node-icon-wrapper">
+                <i class="fa-solid fa-truck-fast"></i>
+              </div>
+              <div class="node-content">
+                <h4>Out for Delivery</h4>
+                <p>Your order is in a temperature-controlled courier vehicle headed your way.</p>
+                <span class="node-time" id="time-delivery">--:--</span>
+              </div>
+            </div>
+            
+            <!-- Node 5 -->
+            <div class="timeline-node" id="node-delivered">
+              <div class="node-icon-wrapper">
+                <i class="fa-solid fa-house-chimney-user"></i>
+              </div>
+              <div class="node-content">
+                <h4>Delivered</h4>
+                <p>Enjoy your gourmet pastries from Crème House.</p>
+                <span class="node-time" id="time-delivered">--:--</span>
+              </div>
+            </div>
+            
+          </div>
+          
+          <!-- Order Progress Simulator Control Block for Testing -->
+          <div class="tracking-simulator-panel">
+            <span>Merchant Order Console (Concierge Control):</span>
+            <div class="simulator-buttons">
+              <button class="btn btn-border btn-sim-step" data-step="0">Confirmed</button>
+              <button class="btn btn-border btn-sim-step" data-step="1">Preparing</button>
+              <button class="btn btn-border btn-sim-step" data-step="2">Baking</button>
+              <button class="btn btn-border btn-sim-step" data-step="3">Shipping</button>
+              <button class="btn btn-border btn-sim-step" data-step="4">Delivered</button>
+            </div>
+          </div>
+          
+          <div class="text-center margin-top-40">
+            <a href="#trang-chu" class="btn btn-luxury-dark">Return to Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>YOUR BAG (<span id="cart-drawer-count">0</span>)</h3>
+      <button class="close-cart-btn" id="close-cart" aria-label="Close cart">&times;</button>
+    </div>
+    
+    <!-- Empty Cart state -->
+    <div class="cart-body-empty" id="cart-empty-state">
+      <i class="fa-solid fa-bag-shopping empty-icon"></i>
+      <p>Your bag is currently empty.</p>
+      <a href="#cua-hang" class="btn btn-luxury" id="btn-cart-shop-now">Continue Shopping</a>
+    </div>
+
+    <!-- Loaded Cart State -->
+    <div class="cart-body" id="cart-body-state" style="display: none;">
+      
+      <!-- Cart Items List -->
+      <div class="cart-items" id="cart-items-list">
+        <!-- Renders dynamically -->
+      </div>
+      
+      <!-- Cart Footer summary -->
+      <div class="cart-footer">
+        <div class="summary-line">
+          <span>Subtotal:</span>
+          <span class="price-val" id="cart-subtotal">0đ</span>
+        </div>
+        <div class="summary-line">
+          <span>Boutique Shipping:</span>
+          <span class="price-val green-text" id="cart-delivery">Complimentary</span>
+        </div>
+        <div class="summary-line total-line">
+          <span>Total:</span>
+          <span class="price-val total-val" id="cart-total">0đ</span>
+        </div>
+        
+        <p class="checkout-terms text-muted">By proceeding, you agree to our Terms of Luxury Service and Patisserie Delivery.</p>
+        
+        <button class="btn btn-luxury-full btn-checkout" id="btn-trigger-checkout">PROCEED TO CHECKOUT</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Checkout Success Modal -->
+  <div class="checkout-modal-overlay" id="checkout-overlay">
+    <div class="checkout-modal">
+      <i class="fa-solid fa-circle-check success-icon"></i>
+      <h2>Order Received!</h2>
+      <p>Thank you for shopping at Crème House. Our concierge will contact you shortly via phone to confirm your order and delivery window.</p>
+      <div class="order-summary-box">
+        <h4>ORDER NUMBER: <span id="order-code">CH-84920</span></h4>
+        <div class="order-details-line">
+          <span>Amount Paid:</span>
+          <strong id="order-total-price">390,000đ</strong>
+        </div>
+      </div>
+      <button class="btn btn-luxury-full" id="btn-close-checkout">Return to Boutique</button>
+    </div>
+  </div>
+
+  <!-- Newsletter Signup (Footer top) -->
+  <section class="newsletter-section">
+    <div class="container text-center">
+      <h3 class="newsletter-title">SUBSCRIBE TO THE CRÈME LETTERS</h3>
+      <p class="newsletter-desc max-w-600 margin-auto">Receive updates on seasonal macarons, exclusive holiday packaging, and private invitations to our Salon de Thé events.</p>
+      
+      <form id="newsletter-form" class="newsletter-form">
+        <input type="email" placeholder="Your Email Address..." required class="newsletter-input" id="newsletter-email">
+        <button type="submit" class="btn btn-newsletter-submit">SUBSCRIBE</button>
+      </form>
+      
+      <div class="newsletter-success" id="newsletter-success-msg" style="display:none;">
+        <i class="fa-solid fa-circle-check"></i> Subscription successful! Welcome to the Crème Inner Circle.
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      
+      <!-- Column 1: Info -->
+      <div class="footer-column brand-column">
+        <img src="assets/logo.png" alt="Crème House Logo" class="footer-logo" style="margin-bottom: 15px;">
+        <p class="brand-tagline">Fabricant de Douceurs since 2026</p>
+        <p class="brand-address">38 Trang Tien, Hoan Kiem District, Hanoi, Vietnam</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-column">
+        <h4 class="footer-col-title">Boutique Shop</h4>
+        <ul class="footer-links">
+          <li><a href="#cua-hang?cat=macarons" data-cat="macarons">Signature Macarons</a></li>
+          <li><a href="#cua-hang?cat=pastries" data-cat="pastries">Patisserie Pastries</a></li>
+          <li><a href="#cua-hang?cat=chocolates" data-cat="chocolates">Gift Chocolate Boxes</a></li>
+          <li><a href="#cua-hang?cat=teas" data-cat="teas">French Teas & Accessories</a></li>
+          <li><a href="#hop-qua-macaron" data-tab="hop-qua-macaron">Custom Box Builder</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Customer Care -->
+      <div class="footer-column">
+        <h4 class="footer-col-title">Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="#lien-he">Contact Concierge</a></li>
+          <li><a href="#chinh-sach?p=delivery">Fresh Delivery Policy</a></li>
+          <li><a href="#chinh-sach?p=pastry-care">Pastry Care Instructions</a></li>
+          <li><a href="#chinh-sach?p=terms">Terms of Service</a></li>
+          <li><a href="#chinh-sach?p=privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Experience -->
+      <div class="footer-column">
+        <h4 class="footer-col-title">Experience</h4>
+        <ul class="footer-links">
+          <li><a href="#cau-chuyen">Our History</a></li>
+          <li><a href="#tra-chieu">Salon de Thé (Hanoi)</a></li>
+          <li><a href="#cua-hang">Online Boutique</a></li>
+          <li><a href="#chinh-sach?p=careers">Careers</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Copyright -->
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Crème House Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS Logic Script -->
+  <script src="app.js"></script>
+</body>
+</html>
